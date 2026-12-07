@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <filter id="shMaint" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#5B342D" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="#FAE4E7"/>
+  <circle cx="140" cy="480" r="160" fill="#FFF0E6"/>
+  <circle cx="670" cy="110" r="140" fill="#FFF9F3"/>
+  <g filter="url(#shMaint)">
+    <rect x="86" y="76" width="628" height="448" rx="28" fill="#FFFFFF" stroke="#5B342D" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="116" y="108" width="170" height="28" rx="14" fill="#FFF0E6"/>
+    <text x="201" y="127" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#5B342D">SITE HEALTH CHECK</text>
+    <!-- 3 metric cards -->
+    <rect x="116" y="158" width="182" height="122" rx="18" fill="#FFF9F3" stroke="#5B342D" stroke-opacity="0.12"/>
+    <circle cx="152" cy="196" r="18" fill="#F4C9CE"/>
+    <path d="M144 196l5 5 11-11" fill="none" stroke="#5B342D" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="134" y="242" font-family="sans-serif" font-size="17" font-weight="700" fill="#5B342D">Fast Loading</text>
+    <text x="134" y="262" font-family="sans-serif" font-size="12" fill="#4A4544">Clean CSS &amp; assets</text>
+
+    <rect x="310" y="158" width="182" height="122" rx="18" fill="#FFF0E6" stroke="#5B342D" stroke-opacity="0.12"/>
+    <circle cx="346" cy="196" r="18" fill="#5B342D"/>
+    <path d="M338 196l5 5 11-11" fill="none" stroke="#FFF9F3" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="328" y="242" font-family="sans-serif" font-size="17" font-weight="700" fill="#5B342D">Zero Broken Links</text>
+    <text x="328" y="262" font-family="sans-serif" font-size="12" fill="#4A4544">Regular audit pass</text>
+
+    <rect x="504" y="158" width="180" height="122" rx="18" fill="#FAE4E7" stroke="#5B342D" stroke-opacity="0.12"/>
+    <circle cx="540" cy="196" r="18" fill="#FFFFFF"/>
+    <path d="M532 196l5 5 11-11" fill="none" stroke="#5B342D" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="522" y="242" font-family="sans-serif" font-size="17" font-weight="700" fill="#5B342D">Mobile Ready</text>
+    <text x="522" y="262" font-family="sans-serif" font-size="12" fill="#4A4544">Tested across views</text>
+
+    <!-- Bottom checklist bar -->
+    <rect x="116" y="302" width="568" height="186" rx="20" fill="#FFF9F3" stroke="#5B342D" stroke-opacity="0.12"/>
+    <text x="142" y="338" font-family="sans-serif" font-size="16" font-weight="700" fill="#5B342D">Ongoing Updates &amp; Technical Care</text>
+    <rect x="142" y="360" width="516" height="30" rx="10" fill="#FFFFFF"/>
+    <circle cx="162" cy="375" r="7" fill="#5B342D"/>
+    <rect x="182" y="370" width="250" height="10" rx="5" fill="#7A4B42" opacity="0.55"/>
+    <rect x="142" y="402" width="516" height="30" rx="10" fill="#FFFFFF"/>
+    <circle cx="162" cy="417" r="7" fill="#F4C9CE"/>
+    <rect x="182" y="412" width="310" height="10" rx="5" fill="#7A4B42" opacity="0.55"/>
+    <rect x="142" y="444" width="516" height="30" rx="10" fill="#FFFFFF"/>
+    <circle cx="162" cy="459" r="7" fill="#5B342D"/>
+    <rect x="182" y="454" width="210" height="10" rx="5" fill="#7A4B42" opacity="0.55"/>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bgEco" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0E6"/>
+      <stop offset="100%" stop-color="#FAE4E7"/>
+    </linearGradient>
+    <filter id="shEco" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#5B342D" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgEco)"/>
+  <circle cx="110" cy="100" r="140" fill="#F4C9CE" opacity="0.45"/>
+  <circle cx="700" cy="510" r="160" fill="#FFF9F3" opacity="0.7"/>
+  <!-- Browser Window -->
+  <g filter="url(#shEco)">
+    <rect x="76" y="68" width="648" height="464" rx="24" fill="#FFFFFF" stroke="#5B342D" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="76" y="68" width="648" height="48" rx="24" fill="#FFF9F3"/>
+    <rect x="76" y="96" width="648" height="20" fill="#FFF9F3"/>
+    <circle cx="112" cy="92" r="6" fill="#F4C9CE"/>
+    <circle cx="134" cy="92" r="6" fill="#5B342D" opacity="0.35"/>
+    <circle cx="156" cy="92" r="6" fill="#5B342D" opacity="0.2"/>
+    <rect x="260" y="82" width="280" height="20" rx="10" fill="#FFF0E6"/>
+    <!-- Storefront Header -->
+    <text x="116" y="156" font-family="sans-serif" font-size="18" font-weight="700" fill="#5B342D">ATELIER STORE</text>
+    <rect x="576" y="136" width="110" height="30" rx="15" fill="#5B342D"/>
+    <text x="631" y="156" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#FFF9F3">Bag (3)</text>
+    <!-- Hero Promo Banner -->
+    <rect x="116" y="182" width="570" height="106" rx="16" fill="#FFF0E6"/>
+    <text x="142" y="220" font-family="sans-serif" font-size="21" font-weight="700" fill="#5B342D">Curated Boutique Collection</text>
+    <text x="142" y="244" font-family="sans-serif" font-size="13" fill="#4A4544">Clean product grids, filters &amp; mobile checkout clarity</text>
+    <rect x="142" y="256" width="106" height="22" rx="11" fill="#F4C9CE"/>
+    <!-- Product Cards -->
+    <g>
+      <rect x="116" y="308" width="174" height="194" rx="16" fill="#FFF9F3" stroke="#5B342D" stroke-opacity="0.1"/>
+      <rect x="130" y="322" width="146" height="96" rx="12" fill="#F4C9CE" opacity="0.7"/>
+      <circle cx="203" cy="370" r="28" fill="#5B342D" opacity="0.85"/>
+      <rect x="130" y="432" width="106" height="12" rx="6" fill="#5B342D"/>
+      <rect x="130" y="452" width="64" height="10" rx="5" fill="#7A4B42" opacity="0.5"/>
+      <rect x="130" y="474" width="146" height="18" rx="9" fill="#5B342D"/>
+    </g>
+    <g>
+      <rect x="314" y="308" width="174" height="194" rx="16" fill="#FFF9F3" stroke="#5B342D" stroke-opacity="0.1"/>
+      <rect x="328" y="322" width="146" height="96" rx="12" fill="#FFF0E6"/>
+      <rect x="378" y="342" width="46" height="56" rx="10" fill="#5B342D" opacity="0.8"/>
+      <rect x="328" y="432" width="114" height="12" rx="6" fill="#5B342D"/>
+      <rect x="328" y="452" width="72" height="10" rx="5" fill="#7A4B42" opacity="0.5"/>
+      <rect x="328" y="474" width="146" height="18" rx="9" fill="#F4C9CE"/>
+    </g>
+    <g>
+      <rect x="512" y="308" width="174" height="194" rx="16" fill="#FFF9F3" stroke="#5B342D" stroke-opacity="0.1"/>
+      <rect x="526" y="322" width="146" height="96" rx="12" fill="#FAE4E7"/>
+      <circle cx="599" cy="370" r="26" fill="#7A4B42" opacity="0.85"/>
+      <rect x="526" y="432" width="98" height="12" rx="6" fill="#5B342D"/>
+      <rect x="526" y="452" width="58" height="10" rx="5" fill="#7A4B42" opacity="0.5"/>
+      <rect x="526" y="474" width="146" height="18" rx="9" fill="#5B342D"/>
+    </g>
+  </g>
+</svg>

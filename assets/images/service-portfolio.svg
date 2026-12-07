@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <filter id="shPort" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#5B342D" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="#FFF0E6"/>
+  <circle cx="680" cy="490" r="170" fill="#F4C9CE" opacity="0.5"/>
+  <circle cx="120" cy="110" r="130" fill="#FFF9F3"/>
+  <g filter="url(#shPort)">
+    <rect x="86" y="74" width="628" height="452" rx="28" fill="#FFF9F3" stroke="#5B342D" stroke-opacity="0.15" stroke-width="2"/>
+    <!-- Header bar inside mockup -->
+    <circle cx="126" cy="116" r="14" fill="#5B342D"/>
+    <rect x="150" y="110" width="110" height="12" rx="6" fill="#5B342D"/>
+    <rect x="490" y="110" width="46" height="10" rx="5" fill="#7A4B42" opacity="0.4"/>
+    <rect x="548" y="110" width="46" height="10" rx="5" fill="#7A4B42" opacity="0.4"/>
+    <rect x="606" y="103" width="76" height="24" rx="12" fill="#F4C9CE"/>
+    <!-- Asymmetric portfolio hero -->
+    <rect x="116" y="160" width="320" height="180" rx="20" fill="#FFFFFF" stroke="#5B342D" stroke-opacity="0.1"/>
+    <rect x="140" y="186" width="110" height="22" rx="11" fill="#F4C9CE"/>
+    <text x="140" y="238" font-family="sans-serif" font-size="22" font-weight="700" fill="#5B342D">Personal Brand</text>
+    <text x="140" y="266" font-family="sans-serif" font-size="22" font-weight="700" fill="#5B342D">&amp; Case Studies</text>
+    <rect x="140" y="290" width="132" height="28" rx="14" fill="#5B342D"/>
+    <!-- Portrait frame on right -->
+    <rect x="456" y="160" width="226" height="180" rx="20" fill="#F4C9CE"/>
+    <circle cx="569" cy="226" r="34" fill="#5B342D"/>
+    <path d="M515 322c0-30 24-52 54-52s54 22 54 52" fill="#5B342D" opacity="0.88"/>
+    <!-- Bottom gallery row -->
+    <rect x="116" y="362" width="176" height="132" rx="16" fill="#FFFFFF" stroke="#5B342D" stroke-opacity="0.1"/>
+    <rect x="132" y="378" width="144" height="68" rx="10" fill="#FFF0E6"/>
+    <rect x="132" y="460" width="96" height="12" rx="6" fill="#5B342D"/>
+    <rect x="312" y="362" width="176" height="132" rx="16" fill="#FFFFFF" stroke="#5B342D" stroke-opacity="0.1"/>
+    <rect x="328" y="378" width="144" height="68" rx="10" fill="#FAE4E7"/>
+    <rect x="328" y="460" width="110" height="12" rx="6" fill="#5B342D"/>
+    <rect x="508" y="362" width="174" height="132" rx="16" fill="#5B342D"/>
+    <text x="532" y="418" font-family="sans-serif" font-size="16" font-weight="700" fill="#FFF9F3">Download CV</text>
+    <rect x="532" y="438" width="110" height="28" rx="14" fill="#F4C9CE"/>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <filter id="shRed" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#5B342D" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="#FFF9F3"/>
+  <circle cx="670" cy="110" r="150" fill="#FFF0E6"/>
+  <circle cx="130" cy="490" r="140" fill="#F4C9CE" opacity="0.45"/>
+  <!-- Old wireframe card in back -->
+  <g transform="rotate(-4 240 290)" opacity="0.85">
+    <rect x="74" y="128" width="280" height="330" rx="18" fill="#EFE8E2" stroke="#5B342D" stroke-opacity="0.2" stroke-width="2" stroke-dasharray="6 5"/>
+    <text x="100" y="168" font-family="sans-serif" font-size="13" font-weight="600" fill="#7A4B42">BEFORE: CLUTTERED LAYOUT</text>
+    <rect x="100" y="190" width="228" height="24" rx="4" fill="#D8CCC3"/>
+    <rect x="100" y="226" width="150" height="14" rx="4" fill="#D8CCC3"/>
+    <rect x="100" y="252" width="228" height="84" rx="6" fill="#E3D9D1"/>
+    <rect x="100" y="352" width="106" height="66" rx="6" fill="#D8CCC3"/>
+    <rect x="222" y="352" width="106" height="66" rx="6" fill="#D8CCC3"/>
+  </g>
+  <!-- Redesigned modern card in front -->
+  <g filter="url(#shRed)">
+    <rect x="270" y="88" width="456" height="418" rx="26" fill="#FFFFFF" stroke="#5B342D" stroke-opacity="0.15" stroke-width="2"/>
+    <rect x="270" y="88" width="456" height="46" rx="26" fill="#FFF0E6"/>
+    <rect x="270" y="114" width="456" height="20" fill="#FFF0E6"/>
+    <text x="302" y="118" font-family="sans-serif" font-size="13" font-weight="700" fill="#5B342D">AFTER: MODERN REDESIGN</text>
+    <rect x="302" y="158" width="110" height="24" rx="12" fill="#F4C9CE"/>
+    <text x="357" y="174" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#5B342D">FRESH UI</text>
+    <text x="302" y="216" font-family="sans-serif" font-size="24" font-weight="700" fill="#5B342D">Clear Hierarchy &amp;</text>
+    <text x="302" y="246" font-family="sans-serif" font-size="24" font-weight="700" fill="#5B342D">Responsive Polish</text>
+    <rect x="302" y="272" width="390" height="114" rx="18" fill="#FFF0E6"/>
+    <rect x="322" y="294" width="170" height="16" rx="8" fill="#5B342D"/>
+    <rect x="322" y="320" width="240" height="11" rx="5" fill="#7A4B42" opacity="0.5"/>
+    <rect x="322" y="344" width="120" height="26" rx="13" fill="#5B342D"/>
+    <circle cx="626" cy="329" r="36" fill="#F4C9CE"/>
+    <!-- Swatches row -->
+    <rect x="302" y="408" width="90" height="68" rx="14" fill="#5B342D"/>
+    <rect x="404" y="408" width="90" height="68" rx="14" fill="#FFF0E6" stroke="#5B342D" stroke-opacity="0.15"/>
+    <rect x="506" y="408" width="90" height="68" rx="14" fill="#F4C9CE"/>
+    <rect x="608" y="408" width="84" height="68" rx="14" fill="#FFF9F3" stroke="#5B342D" stroke-opacity="0.15"/>
+  </g>
+</svg>
