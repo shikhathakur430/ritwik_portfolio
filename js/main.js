@@ -7,6 +7,7 @@
   'use strict';
 
   document.addEventListener('DOMContentLoaded', () => {
+    initThemeToggle();
     initPreloader();
     initHeaderAndNav();
     initTypingAnimation();
@@ -15,7 +16,60 @@
     initFloatingDock();
     initCustomCursor();
     initServiceDetailsToggles();
+    initFaqAccordion();
   });
+
+  /* 0. Theme Toggle & Persistence (Default: Dark Mode) */
+  function initThemeToggle() {
+    const STORAGE_KEY = 'ritwik_portfolio_theme';
+    const root = document.documentElement;
+    const toggleBtn = document.getElementById('theme-toggle-btn');
+
+    const getStoredTheme = () => {
+      try {
+        const saved = window.localStorage.getItem(STORAGE_KEY);
+        return saved === 'light' || saved === 'dark' ? saved : 'dark';
+      } catch (err) {
+        return 'dark';
+      }
+    };
+
+    const applyTheme = (theme, animate) => {
+      if (animate) {
+        root.classList.add('theme-transitioning');
+        window.setTimeout(() => root.classList.remove('theme-transitioning'), 360);
+      }
+
+      if (theme === 'light') {
+        root.setAttribute('data-theme', 'light');
+      } else {
+        root.setAttribute('data-theme', 'dark');
+      }
+
+      if (toggleBtn) {
+        const isLight = theme === 'light';
+        toggleBtn.setAttribute('aria-pressed', String(isLight));
+        toggleBtn.setAttribute('aria-label', isLight ? 'Switch Theme (Current: Light Mode)' : 'Switch Theme (Current: Dark Mode)');
+      }
+
+      try {
+        window.localStorage.setItem(STORAGE_KEY, theme);
+      } catch (err) {
+        // Ignore storage restrictions
+      }
+    };
+
+    // Sync initial attribute and button aria state cleanly
+    applyTheme(getStoredTheme(), false);
+
+    if (toggleBtn) {
+      toggleBtn.addEventListener('click', () => {
+        const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+        const next = current === 'light' ? 'dark' : 'light';
+        applyTheme(next, true);
+      });
+    }
+  }
 
   /* 1. Branded Preloader */
   function initPreloader() {
@@ -142,10 +196,10 @@
     if (!target) return;
 
     const titles = [
-      'Frontend Specialist',
-      'Responsive UI Builder',
-      'Creative Web Designer',
-      'Clean Code Builder'
+      'Brand Strategist',
+      'Growth Advisor',
+      'Digital Marketer',
+      'Campaign Planner'
     ];
 
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -274,23 +328,13 @@
     counters.forEach((c) => obs.observe(c));
   }
 
-  /* 6. Floating Dock Go Up / Go Down Actions */
+  /* 6. Floating Dock Go Up Action */
   function initFloatingDock() {
     const goUpBtn = document.getElementById('dock-go-up');
-    const goDownBtn = document.getElementById('dock-go-down');
 
     if (goUpBtn) {
       goUpBtn.addEventListener('click', () => {
         window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-    }
-
-    if (goDownBtn) {
-      goDownBtn.addEventListener('click', () => {
-        window.scrollTo({
-          top: document.documentElement.scrollHeight,
-          behavior: 'smooth'
-        });
       });
     }
   }
@@ -358,6 +402,23 @@
         const isOpen = panel.classList.toggle('is-open');
         btn.setAttribute('aria-expanded', String(isOpen));
         btn.textContent = isOpen ? 'Show Less' : 'Learn More';
+      });
+    });
+  }
+  /* 9. Home Page Interactive FAQ Accordion */
+  function initFaqAccordion() {
+    const items = document.querySelectorAll('.faq-item');
+    if (!items.length) return;
+
+    items.forEach((item) => {
+      const trigger = item.querySelector('.faq-trigger');
+      const panel = item.querySelector('.faq-panel');
+      if (!trigger || !panel) return;
+
+      trigger.addEventListener('click', () => {
+        const isOpen = item.classList.toggle('is-open');
+        trigger.setAttribute('aria-expanded', String(isOpen));
+        panel.setAttribute('aria-hidden', String(!isOpen));
       });
     });
   }

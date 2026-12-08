@@ -131,16 +131,16 @@
     ];
     if (phone) lines.push(`Phone: ${phone}`);
     if (service) lines.push(`Service Interested In: ${service}`);
-    if (websiteType) lines.push(`Website Type: ${websiteType}`);
+    if (websiteType) lines.push(`Consulting Focus: ${websiteType}`);
     if (budget) lines.push(`Estimated Budget: ${budget}`);
     if (message) {
       lines.push(``);
-      lines.push(`Project Details:`);
+      lines.push(`Brand / Campaign Details:`);
       lines.push(message);
     }
 
     const subject = encodeURIComponent(
-      `Portfolio Inquiry from ${name}${service ? ' — ' + service : ''}`
+      `Marketing Consultation Inquiry from ${name}${service ? ' — ' + service : ''}`
     );
     const body = encodeURIComponent(lines.join('\n'));
     const mailtoUrl = `mailto:${OWNER_EMAIL}?subject=${subject}&body=${body}`;
@@ -149,7 +149,7 @@
       feedback.className = 'form-feedback is-success';
       feedback.innerHTML =
         `Thank you, <strong>${escapeHtml(name)}</strong>! Your inquiry is ready to send via your email app to <strong>${OWNER_EMAIL}</strong>. ` +
-        `<a href="${mailtoUrl}" style="text-decoration:underline;font-weight:600;color:#5B342D;">Click here if your mail app did not open automatically</a>.`;
+        `<a href="${mailtoUrl}" style="text-decoration:underline;font-weight:600;color:inherit;">Click here if your mail app did not open automatically</a>.`;
     }
 
     // Trigger frontend mailto client cleanly without pretending database persistence

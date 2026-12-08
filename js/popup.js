@@ -47,9 +47,9 @@
     modal.innerHTML = `
       <div class="popup-card">
         <button type="button" class="popup-close" id="popup-close-btn" aria-label="Close popup">&times;</button>
-        <span class="eyebrow eyebrow-pink">Quick Project Note</span>
-        <h2 id="popup-heading" style="font-size:1.58rem;margin-bottom:8px;">LET'S BUILD SOMETHING TOGETHER!</h2>
-        <p style="font-size:0.95rem;margin-bottom:20px;">Have an idea for your next website? Let's make it happen!</p>
+        <span class="eyebrow eyebrow-pink">Quick Strategy Note</span>
+        <h2 id="popup-heading" style="font-size:1.58rem;margin-bottom:8px;">LET'S GROW YOUR BRAND TOGETHER!</h2>
+        <p style="font-size:0.95rem;margin-bottom:20px;">Have goals for your next campaign or brand launch? Let's make it happen!</p>
 
         <form id="popup-inquiry-form" novalidate>
           <div class="form-group">
@@ -72,22 +72,22 @@
           </div>
 
           <div class="form-group">
-            <label class="form-label" for="popup-website-type">Website Type (Optional)</label>
+            <label class="form-label" for="popup-website-type">Consulting Focus (Optional)</label>
             <select class="form-control" id="popup-website-type" name="website_type">
               <option value="">Select an option (optional)</option>
-              <option value="Business Website">Business Website</option>
-              <option value="Landing Page">Landing Page</option>
-              <option value="E-commerce Store">E-commerce Store</option>
-              <option value="Portfolio Website">Portfolio Website</option>
-              <option value="Website Redesign">Website Redesign</option>
-              <option value="Other / Custom">Other / Custom</option>
+              <option value="Brand Strategy">Brand Strategy</option>
+              <option value="Digital Marketing Campaign">Digital Marketing Campaign</option>
+              <option value="Content & Social Media">Content &amp; Social Media</option>
+              <option value="Conversion & Funnel Audit">Conversion &amp; Funnel Audit</option>
+              <option value="Full Marketing Retainer">Full Marketing Retainer</option>
+              <option value="Other / Consultation">Other / General Consultation</option>
             </select>
             <div class="field-error"></div>
           </div>
 
           <div class="form-group">
             <label class="form-label" for="popup-message">Message (Optional)</label>
-            <textarea class="form-control" id="popup-message" name="message" rows="3" placeholder="Tell me briefly about your goals or timeline..."></textarea>
+            <textarea class="form-control" id="popup-message" name="message" rows="3" placeholder="Tell me briefly about your brand goals or campaign timeline..."></textarea>
             <div class="field-error"></div>
           </div>
 
@@ -225,12 +225,12 @@
       `Email: ${emailVal}`,
       `Contact Number: ${phoneVal}`
     ];
-    if (typeEl && typeEl.value) bodyLines.push(`Website Type: ${typeEl.value}`);
+    if (typeEl && typeEl.value) bodyLines.push(`Consulting Focus: ${typeEl.value}`);
     if (msgEl && msgEl.value.trim()) {
       bodyLines.push('', 'Message:', msgEl.value.trim());
     }
 
-    const subject = encodeURIComponent(`Quick Project Inquiry from ${nameVal}`);
+    const subject = encodeURIComponent(`Marketing Consulting Inquiry from ${nameVal}`);
     const body = encodeURIComponent(bodyLines.join('\n'));
     const mailtoUrl = `mailto:${OWNER_EMAIL}?subject=${subject}&body=${body}`;
 
@@ -238,7 +238,7 @@
       feedback.className = 'form-feedback is-success';
       feedback.innerHTML =
         `Thank you, <strong>${escapeHtml(nameVal)}</strong>! Your inquiry is ready to send to <strong>${OWNER_EMAIL}</strong>. ` +
-        `<a href="${mailtoUrl}" style="text-decoration:underline;font-weight:600;color:#5B342D;">Click here if your mail app did not open automatically</a>.`;
+        `<a href="${mailtoUrl}" style="text-decoration:underline;font-weight:600;color:inherit;">Click here if your mail app did not open automatically</a>.`;
     }
 
     form.reset();

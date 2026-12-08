@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <filter id="shDesk" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#252B2A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="#EAE6DF"/>
+  <circle cx="150" cy="110" r="190" fill="#F7F5F0"/>
+  <circle cx="1050" cy="560" r="210" fill="#B28B62" fill-opacity="0.18"/>
+  <circle cx="960" cy="120" r="120" fill="#315B55" fill-opacity="0.1"/>
+
+  <g filter="url(#shDesk)">
+    <rect x="90" y="72" width="1020" height="531" rx="30" fill="#F7F5F0" stroke="#315B55" stroke-opacity="0.18" stroke-width="2"/>
+
+    <!-- Top Studio Header -->
+    <rect x="130" y="106" width="228" height="32" rx="16" fill="#315B55"/>
+    <text x="244" y="127" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#F7F5F0">BRAND STRATEGY STUDIO</text>
+    <circle cx="1012" cy="122" r="12" fill="#EAE6DF"/>
+    <circle cx="1044" cy="122" r="12" fill="#B28B62"/>
+
+    <!-- Left Card: Brand Positioning & Growth Trend -->
+    <rect x="130" y="164" width="540" height="252" rx="22" fill="#FFFFFF" stroke="#315B55" stroke-opacity="0.12"/>
+    <rect x="158" y="190" width="142" height="24" rx="12" fill="#EAE6DF"/>
+    <text x="229" y="206" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#315B55">CAMPAIGN MOMENTUM</text>
+    <text x="158" y="246" font-family="sans-serif" font-size="24" font-weight="700" fill="#252B2A">Strategic Growth Roadmap</text>
+
+    <!-- Chart grid lines -->
+    <line x1="158" y1="286" x2="640" y2="286" stroke="#EAE6DF" stroke-width="1.5"/>
+    <line x1="158" y1="326" x2="640" y2="326" stroke="#EAE6DF" stroke-width="1.5"/>
+    <line x1="158" y1="366" x2="640" y2="366" stroke="#EAE6DF" stroke-width="1.5"/>
+
+    <!-- Rising Bars + Curve -->
+    <rect x="176" y="344" width="38" height="44" rx="8" fill="#EAE6DF"/>
+    <rect x="246" y="330" width="38" height="58" rx="8" fill="#EAE6DF"/>
+    <rect x="316" y="312" width="38" height="76" rx="8" fill="#B28B62" fill-opacity="0.42"/>
+    <rect x="386" y="294" width="38" height="94" rx="8" fill="#B28B62" fill-opacity="0.65"/>
+    <rect x="456" y="274" width="38" height="114" rx="8" fill="#315B55" fill-opacity="0.72"/>
+    <rect x="526" y="256" width="38" height="132" rx="8" fill="#315B55"/>
+
+    <path d="M195 344 C265 326 335 304 405 288 C475 272 525 248 595 232" fill="none" stroke="#B28B62" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="595" cy="232" r="7" fill="#B28B62"/>
+    <circle cx="595" cy="232" r="13" fill="#B28B62" fill-opacity="0.22"/>
+
+    <!-- Right Card: Audience & Channel Mix -->
+    <rect x="694" y="164" width="376" height="252" rx="22" fill="#24332F"/>
+    <rect x="724" y="190" width="136" height="24" rx="12" fill="#315B55"/>
+    <text x="792" y="206" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#F5F3ED">FUNNEL PILLARS</text>
+    <text x="724" y="246" font-family="sans-serif" font-size="22" font-weight="700" fill="#F5F3ED">Audience &amp; Message</text>
+
+    <rect x="724" y="268" width="316" height="36" rx="10" fill="#17211F"/>
+    <circle cx="746" cy="286" r="6" fill="#8EAD9D"/>
+    <text x="764" y="291" font-family="sans-serif" font-size="14" font-weight="600" fill="#F5F3ED">01. Brand Positioning &amp; Voice</text>
+
+    <rect x="724" y="314" width="316" height="36" rx="10" fill="#17211F"/>
+    <circle cx="746" cy="332" r="6" fill="#C5A77D"/>
+    <text x="764" y="337" font-family="sans-serif" font-size="14" font-weight="600" fill="#F5F3ED">02. Content &amp; Channel Reach</text>
+
+    <rect x="724" y="360" width="316" height="36" rx="10" fill="#17211F"/>
+    <circle cx="746" cy="378" r="6" fill="#8EAD9D"/>
+    <text x="764" y="383" font-family="sans-serif" font-size="14" font-weight="600" fill="#F5F3ED">03. Conversion Journey Audit</text>
+
+    <!-- Bottom Strip: Brand Palette & Editorial Calendar -->
+    <rect x="130" y="438" width="295" height="130" rx="20" fill="#FFFFFF" stroke="#315B55" stroke-opacity="0.12"/>
+    <text x="156" y="472" font-family="sans-serif" font-size="15" font-weight="700" fill="#252B2A">Brand Identity Swatches</text>
+    <rect x="156" y="492" width="52" height="52" rx="12" fill="#315B55"/>
+    <rect x="218" y="492" width="52" height="52" rx="12" fill="#B28B62"/>
+    <rect x="280" y="492" width="52" height="52" rx="12" fill="#EAE6DF"/>
+    <rect x="342" y="492" width="52" height="52" rx="12" fill="#252B2A"/>
+
+    <rect x="448" y="438" width="300" height="130" rx="20" fill="#FFFFFF" stroke="#315B55" stroke-opacity="0.12"/>
+    <text x="474" y="472" font-family="sans-serif" font-size="15" font-weight="700" fill="#252B2A">Editorial Calendar</text>
+    <rect x="474" y="490" width="118" height="24" rx="12" fill="#EAE6DF"/>
+    <text x="533" y="506" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#315B55">Launch Narrative</text>
+    <rect x="602" y="490" width="118" height="24" rx="12" fill="#315B55"/>
+    <text x="661" y="506" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="600" fill="#F7F5F0">Social Cadence</text>
+    <rect x="474" y="524" width="246" height="18" rx="9" fill="#EAE6DF"/>
+
+    <rect x="772" y="438" width="298" height="130" rx="20" fill="#315B55"/>
+    <text x="798" y="476" font-family="sans-serif" font-size="16" font-weight="700" fill="#F7F5F0">Your Vision, My Strategy</text>
+    <text x="798" y="504" font-family="sans-serif" font-size="13" fill="#EAE6DF">Research &#8226; Messaging &#8226; Growth</text>
+    <rect x="798" y="522" width="144" height="24" rx="12" fill="#B28B62"/>
+  </g>
+</svg>

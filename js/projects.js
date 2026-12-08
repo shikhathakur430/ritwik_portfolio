@@ -1,98 +1,98 @@
 /**
- * RITWIK SACHDEVA PORTFOLIO - PROJECTS FILTERING & INTERACTIVE PREVIEW MODAL
- * Replace liveDemoUrl and githubUrl below with your live project links when ready.
+ * RITWIK SACHDEVA PORTFOLIO - MARKETING CASE STUDIES FILTERING & PREVIEW MODAL
+ * Replace liveDemoUrl below with your published case-study deck links when ready.
  */
 (function () {
   'use strict';
 
   const PROJECTS_DATA = {
     'velvet-crumb': {
-      title: 'Velvet Crumb — Artisan Bakery Landing Page',
-      category: 'Landing Pages',
+      title: 'Velvet Crumb — Artisan Bakery Launch Strategy',
+      category: 'Launch Campaigns',
       image: 'assets/images/project-landing.jpg',
-      summary: 'A warm, high-converting product launch landing page crafted for an artisan bakery brand with editorial typography, seasonal menu highlights, and quick pre-order CTAs.',
-      role: 'Design & Frontend Development (Editable Project Concept)',
+      summary: 'A warm seasonal product launch strategy for an artisan bakery brand, aligning neighborhood storytelling, pre-order messaging, and digital touchpoints.',
+      role: 'Launch Strategy & Messaging Architecture (Editable Case Study Concept)',
       deliverables: [
-        'Responsive hero showcase with clear call-to-action',
-        'Interactive seasonal menu tabs and mobile-first layout',
-        'Fast-loading semantic HTML5 and clean CSS3 transitions'
+        'Offer positioning and seasonal menu launch narrative',
+        'Pre-order landing flow and clear customer call-to-action',
+        'Local search and social content pillar roadmap'
       ],
-      tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive UI'],
-      liveDemoUrl: '', // Add your live URL here when deployed
-      githubUrl: ''    // Add your GitHub repository URL here
+      tech: ['Launch Strategy', 'Messaging', 'Customer Funnel', 'Brand Voice'],
+      liveDemoUrl: '',
+      githubUrl: ''
     },
     'atelier-monolith': {
-      title: 'Atelier Monolith — Architecture Studio Website',
-      category: 'Business Websites',
+      title: 'Atelier Monolith — Architecture Brand Positioning',
+      category: 'Brand Strategy',
       image: 'assets/images/project-business.jpg',
-      summary: 'A multi-section business website built for a modern interior and architectural practice, pairing calm editorial spacing with clear project storytelling.',
-      role: 'UI Structure & Frontend Build (Editable Project Concept)',
+      summary: 'A refined brand positioning framework for an architectural practice, organizing service tiers, client trust signals, and consultation discovery flow.',
+      role: 'Brand Positioning & Content Structure (Editable Case Study Concept)',
       deliverables: [
-        'Asymmetrical editorial grid for studio portfolio',
-        'Service breakdown and consultation inquiry flow',
-        'Accessible navigation across desktop, tablet, and mobile'
+        'Editorial brand narrative and target-client persona mapping',
+        'Service architecture and high-trust consultation pathway',
+        'Consistent visual tone across digital touchpoints'
       ],
-      tech: ['HTML5', 'CSS Grid', 'Vanilla JS', 'SEO Meta'],
+      tech: ['Brand Positioning', 'B2B Advisory', 'Content Architecture', 'SEO Brief'],
       liveDemoUrl: '',
       githubUrl: ''
     },
     'bloom-botanicals': {
-      title: 'Bloom Botanicals — Boutique Skincare Storefront',
-      category: 'E-commerce',
+      title: 'Bloom Botanicals — Skincare Brand Growth',
+      category: 'E-commerce Growth',
       image: 'assets/images/project-ecommerce.jpg',
-      summary: 'An inviting e-commerce storefront interface featuring clean product cards, category browsing, variant selection states, and a warm pastel visual palette.',
-      role: 'Frontend Storefront UI (Editable Project Concept)',
+      summary: 'An e-commerce merchandising and digital marketing blueprint highlighting product discovery, collection storytelling, and retention-ready customer journeys.',
+      role: 'E-commerce Marketing & Customer Journey (Editable Case Study Concept)',
       deliverables: [
-        'Clean product grid with hover preview and category tags',
-        'Interactive filterable product showcase',
-        'Mobile-friendly product card and cart drawer UI'
+        'Category storytelling and product-tier value framing',
+        'Merchandising flow and browse-to-cart friction audit',
+        'Email lifecycle and seasonal campaign calendar'
       ],
-      tech: ['HTML5', 'CSS3', 'JavaScript', 'E-commerce UI'],
+      tech: ['E-commerce Growth', 'Retention', 'Merchandising', 'Paid Social'],
       liveDemoUrl: '',
       githubUrl: ''
     },
     'prism-atelier': {
-      title: 'Prism Creative — Digital Studio Showcase',
-      category: 'Creative Websites',
+      title: 'Prism Creative — Studio Identity & Campaign Direction',
+      category: 'Creative Strategy',
       image: 'assets/images/project-creative.jpg',
-      summary: 'A vibrant, personality-driven creative studio website combining playful rounded geometry, smooth scroll reveals, and interactive case preview cards.',
-      role: 'Creative Concept & Frontend Code (Editable Project Concept)',
+      summary: 'A distinctive creative direction and brand voice playbook designed to help a modern studio stand out with clear differentiation and audience clarity.',
+      role: 'Creative Marketing Direction (Editable Case Study Concept)',
       deliverables: [
-        'Custom marquee and interactive motion accents',
-        'Modular component styling without heavy frameworks',
-        'Cross-browser responsive performance optimization'
+        'Brand voice guidelines and key differentiator messaging',
+        'Interactive showcase storytelling and content pillars',
+        'Cross-channel campaign visual and copy direction'
       ],
-      tech: ['HTML5', 'CSS3', 'Vanilla JS', 'Motion UI'],
+      tech: ['Creative Direction', 'Brand Identity', 'Content Pillars', 'Positioning'],
       liveDemoUrl: '',
       githubUrl: ''
     },
     'aura-launch': {
-      title: 'Aura Desk — Productivity App Launch Page',
-      category: 'Landing Pages',
+      title: 'Aura Desk — Product Go-To-Market Plan',
+      category: 'Launch Campaigns',
       image: 'assets/images/service-landing.jpg',
-      summary: 'A focused single-product launch page designed to turn visitor curiosity into sign-ups with clear feature sections, visual hierarchy, and clean forms.',
-      role: 'Landing Page Build (Editable Project Concept)',
+      summary: 'A focused go-to-market strategy crafted to clarify product benefits, build early waitlist interest, and guide prospects smoothly toward inquiry.',
+      role: 'Go-To-Market Planning (Editable Case Study Concept)',
       deliverables: [
-        'Conversion-oriented section flow and visual contrast',
-        'Client-side validated waitlist and inquiry form',
-        'Lightweight CSS-only hover and reveal polish'
+        'Above-the-fold value proposition and benefit hierarchy',
+        'Waitlist capture strategy and launch sequence messaging',
+        'Campaign landing page conversion audit'
       ],
-      tech: ['HTML5', 'CSS3', 'JavaScript', 'Form Validation'],
+      tech: ['Go-To-Market', 'Value Framing', 'Waitlist Funnel', 'Copy Direction'],
       liveDemoUrl: '',
       githubUrl: ''
     },
     'katha-digital': {
-      title: 'Katha Advisory — Consulting Firm Website',
-      category: 'Business Websites',
+      title: 'Katha Advisory — Consultancy Growth Framework',
+      category: 'Brand Strategy',
       image: 'assets/images/service-responsive.jpg',
-      summary: 'A structured multi-device corporate website tailored for a boutique consultancy, built for clarity, fast loading, and effortless reading on every screen.',
-      role: 'Responsive Website Build (Editable Project Concept)',
+      summary: 'A multi-touchpoint marketing strategy tailored for an advisory practice, focused on thought leadership, clear service clarity, and effortless prospect communication.',
+      role: 'Advisory Positioning & Content Plan (Editable Case Study Concept)',
       deliverables: [
-        'Multi-breakpoint responsive layout (desktop, tablet, phone)',
-        'Clear service hierarchy and contact touchpoints',
-        'Clean semantic markup for strong search indexing'
+        'Executive messaging matrix and service tier differentiation',
+        'Multi-channel content visibility across desktop and mobile journeys',
+        'Clear consultation onboarding and follow-up touchpoints'
       ],
-      tech: ['HTML5', 'CSS3', 'Responsive Design', 'Git'],
+      tech: ['Consultancy Brand', 'Thought Leadership', 'Audience Mapping', 'Journey Audit'],
       liveDemoUrl: '',
       githubUrl: ''
     }
@@ -183,11 +183,11 @@
         demoBtn.href = data.liveDemoUrl;
         demoBtn.target = '_blank';
         demoBtn.rel = 'noopener noreferrer';
-        demoBtn.textContent = 'Open Live Demo';
+        demoBtn.textContent = 'View Full Case Study';
       } else {
-        demoBtn.href = 'contact.html?service=Website%20Development';
+        demoBtn.href = 'contact.html?service=Brand%20Strategy';
         demoBtn.removeAttribute('target');
-        demoBtn.textContent = 'Request Similar Project';
+        demoBtn.textContent = 'Request Similar Strategy';
       }
 
       if (data.githubUrl) {
@@ -202,11 +202,7 @@
       if (!data.liveDemoUrl && !data.githubUrl) {
         noteEl.style.display = 'block';
         noteEl.textContent =
-          triggerType === 'github'
-            ? 'Editable Placeholder: Add your repository URL inside js/projects.js when you publish this project on GitHub.'
-            : triggerType === 'demo'
-              ? 'Editable Placeholder: Add your live deployment URL inside js/projects.js to link directly to the live site.'
-              : 'Editable Portfolio Concept: Update screenshots, descriptions, and live/GitHub URLs directly in js/projects.js.';
+          'Editable Case Study Slot: Update visuals, strategy notes, and live presentation links directly inside js/projects.js.';
       } else {
         noteEl.style.display = 'none';
       }

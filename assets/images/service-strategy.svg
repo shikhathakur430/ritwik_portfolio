@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <filter id="shStrat" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#252B2A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="#EAE6DF"/>
+  <circle cx="670" cy="110" r="150" fill="#F7F5F0"/>
+  <circle cx="130" cy="490" r="170" fill="#B28B62" fill-opacity="0.18"/>
+  <g filter="url(#shStrat)">
+    <rect x="86" y="74" width="628" height="452" rx="28" fill="#F7F5F0" stroke="#315B55" stroke-opacity="0.16" stroke-width="2"/>
+    <rect x="118" y="108" width="194" height="28" rx="14" fill="#315B55"/>
+    <text x="215" y="127" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#F7F5F0">BRAND POSITIONING MATRIX</text>
+
+    <!-- Positioning 2x2 Quadrant -->
+    <rect x="118" y="158" width="286" height="226" rx="20" fill="#FFFFFF" stroke="#315B55" stroke-opacity="0.12"/>
+    <line x1="261" y1="180" x2="261" y2="362" stroke="#EAE6DF" stroke-width="2"/>
+    <line x1="140" y1="271" x2="382" y2="271" stroke="#EAE6DF" stroke-width="2"/>
+    <circle cx="204" cy="312" r="16" fill="#EAE6DF"/>
+    <circle cx="228" cy="236" r="18" fill="#B28B62" fill-opacity="0.45"/>
+    <circle cx="324" cy="216" r="24" fill="#315B55"/>
+    <circle cx="324" cy="216" r="9" fill="#F7F5F0"/>
+    <text x="324" y="256" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#315B55">TARGET SPACE</text>
+
+    <!-- Brand Pillars Stack -->
+    <rect x="424" y="158" width="260" height="226" rx="20" fill="#FFFFFF" stroke="#315B55" stroke-opacity="0.12"/>
+    <text x="448" y="194" font-family="sans-serif" font-size="17" font-weight="700" fill="#252B2A">Core Brand Pillars</text>
+    <rect x="448" y="214" width="212" height="36" rx="10" fill="#EAE6DF"/>
+    <circle cx="468" cy="232" r="7" fill="#315B55"/>
+    <text x="486" y="237" font-family="sans-serif" font-size="13" font-weight="600" fill="#252B2A">Clear Value Story</text>
+
+    <rect x="448" y="262" width="212" height="36" rx="10" fill="#EAE6DF"/>
+    <circle cx="468" cy="280" r="7" fill="#B28B62"/>
+    <text x="486" y="285" font-family="sans-serif" font-size="13" font-weight="600" fill="#252B2A">Audience Resonance</text>
+
+    <rect x="448" y="310" width="212" height="36" rx="10" fill="#315B55"/>
+    <circle cx="468" cy="328" r="7" fill="#C5A77D"/>
+    <text x="486" y="333" font-family="sans-serif" font-size="13" font-weight="600" fill="#F7F5F0">Visual Consistency</text>
+
+    <!-- Bottom Tone & Messaging Strip -->
+    <rect x="118" y="404" width="566" height="92" rx="18" fill="#24332F"/>
+    <text x="146" y="440" font-family="sans-serif" font-size="16" font-weight="700" fill="#F5F3ED">Identity &amp; Messaging Architecture</text>
+    <rect x="146" y="456" width="136" height="22" rx="11" fill="#8EAD9D"/>
+    <rect x="294" y="456" width="136" height="22" rx="11" fill="#C5A77D"/>
+    <rect x="442" y="456" width="136" height="22" rx="11" fill="#315B55"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <filter id="shMkt" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#252B2A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="#F7F5F0"/>
+  <circle cx="140" cy="120" r="140" fill="#EAE6DF"/>
+  <circle cx="670" cy="480" r="170" fill="#315B55" fill-opacity="0.12"/>
+  <g filter="url(#shMkt)">
+    <rect x="86" y="76" width="628" height="448" rx="28" fill="#FFFFFF" stroke="#315B55" stroke-opacity="0.16" stroke-width="2"/>
+    <rect x="118" y="108" width="210" height="28" rx="14" fill="#EAE6DF"/>
+    <text x="223" y="127" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#315B55">DIGITAL CHANNEL STRATEGY</text>
+
+    <!-- Channel Cards Row -->
+    <rect x="118" y="158" width="176" height="106" rx="18" fill="#EAE6DF"/>
+    <text x="138" y="192" font-family="sans-serif" font-size="14" font-weight="700" fill="#315B55">Search &amp; Content</text>
+    <rect x="138" y="210" width="120" height="10" rx="5" fill="#B28B62"/>
+    <rect x="138" y="230" width="90" height="10" rx="5" fill="#315B55" fill-opacity="0.5"/>
+
+    <rect x="312" y="158" width="176" height="106" rx="18" fill="#315B55"/>
+    <text x="332" y="192" font-family="sans-serif" font-size="14" font-weight="700" fill="#F7F5F0">Social Campaigns</text>
+    <rect x="332" y="210" width="128" height="10" rx="5" fill="#C5A77D"/>
+    <rect x="332" y="230" width="96" height="10" rx="5" fill="#8EAD9D"/>
+
+    <rect x="506" y="158" width="178" height="106" rx="18" fill="#EAE6DF"/>
+    <text x="526" y="192" font-family="sans-serif" font-size="14" font-weight="700" fill="#252B2A">Email &amp; Lifecycle</text>
+    <rect x="526" y="210" width="110" height="10" rx="5" fill="#315B55"/>
+    <rect x="526" y="230" width="84" height="10" rx="5" fill="#B28B62" fill-opacity="0.6"/>
+
+    <!-- Growth Curve Panel -->
+    <rect x="118" y="286" width="566" height="206" rx="20" fill="#F7F5F0" stroke="#315B55" stroke-opacity="0.12"/>
+    <text x="146" y="324" font-family="sans-serif" font-size="17" font-weight="700" fill="#252B2A">Campaign Reach &amp; Touchpoint Flow</text>
+    <path d="M150 446 C230 434 290 398 370 392 C450 386 520 352 630 330" fill="none" stroke="#315B55" stroke-width="4" stroke-linecap="round"/>
+    <path d="M150 456 C240 446 310 426 390 416 C470 406 540 382 630 364" fill="none" stroke="#B28B62" stroke-width="3" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <circle cx="370" cy="392" r="7" fill="#315B55"/>
+    <circle cx="630" cy="330" r="8" fill="#B28B62"/>
+  </g>
+</svg>
