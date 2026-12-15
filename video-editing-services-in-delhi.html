@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
@@ -16,15 +16,27 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('ritwik_portfolio_theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) { }
-    })();
-  </script>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .faq-item.is-open .faq-panel {
+      max-height: 600px;
+    }
+
+    .faq-panel-inner {
+      padding: 16px 20px;
+    }
+
+    .faq-panel-inner p {
+      margin: 0;
+    }
+
+    @media (max-width: 680px) {
+      .faq-panel-inner {
+        margin: 0 18px 18px;
+        padding: 14px 16px;
+      }
+    }
+  </style>
 </head>
 
 <body class="service-detail-page">
@@ -108,29 +120,12 @@
             <a href="website-designer-in-delhi.html" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
+        <div class="nav-item"><a href="blogs.html" class="nav-link" data-page="blogs.html">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies.html" class="nav-link" data-page="case-studies.html">Case Studies</a></div>
         <div class="nav-item"><a href="contact.html" class="nav-link" data-page="contact.html">Contact</a></div>
       </nav>
 
       <div class="header-actions">
-        <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch Theme"
-          aria-pressed="false" data-tooltip="Switch Theme" title="Switch Theme">
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="5" />
-            <line x1="12" y1="1" x2="12" y2="3" />
-            <line x1="12" y1="21" x2="12" y2="23" />
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-            <line x1="1" y1="12" x2="3" y2="12" />
-            <line x1="21" y1="12" x2="23" y2="12" />
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-          </svg>
-        </button>
         <div class="header-cta">
           <a href="contact.html" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
@@ -170,6 +165,8 @@
         <a href="website-designer-in-delhi.html">Website Designer in Delhi</a>
       </div>
     </div>
+    <div class="mobile-nav-item"><a href="blogs.html" class="mobile-nav-link" data-page="blogs.html">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies.html" class="mobile-nav-link" data-page="case-studies.html">Case Studies</a></div>
     <div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link" data-page="contact.html">Contact</a>
     </div>
     <div class="mobile-contact-box">
@@ -250,18 +247,138 @@
           <p>If you’re comparing options for the best video editing agency or freelancer in Delhi, the more useful question is whether the editor understands what the video needs to do – hold attention, drive clicks, or represent a brand clearly – not just whether the cuts are smooth. Ritwik Sachdeva is a strong choice specifically because the editing work is backed by hands-on performance marketing experience, which means Reels, ad creatives, and campaign videos are edited with an understanding of what actually drives retention and conversion, not just visual technique.</p>
           <h3>Frequently Asked Questions</h3>
           <div class="faq-list">
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">What video editing services do you provide in Delhi?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Do you edit Instagram Reels and YouTube Shorts?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">What video formats and platforms are supported?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Which software do you use for video editing?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Can you edit videos specifically for Meta and Google Ads?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Do you provide captions, subtitles, B-roll and motion graphics?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">How long does video editing take?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">How much do video editing services cost in Delhi?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Is it better to hire a freelance video editor or a video editing agency?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Do you provide e-commerce product video editing?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">How do you make video editing focused on engagement and retention?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Why choose a video editor with performance marketing experience?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
+                <span class="faq-question">What video editing services do you provide in Delhi?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-1" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Video editing services include Instagram Reels and YouTube Shorts editing, corporate video editing, podcast video editing, e-commerce product video editing, promotional and performance ad video editing, and motion graphics.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+                <span class="faq-question">Do you edit Instagram Reels and YouTube Shorts?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-2" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Yes. Short-form videos are edited around fast-paced cuts, strong hooks, trend alignment, dynamic captions and audience retention so the content is designed to hold attention rather than simply look polished.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+                <span class="faq-question">What video formats and platforms are supported?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-3" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Editing is available for Instagram Reels, YouTube Shorts and TikTok in vertical 9:16 format, as well as standard 16:9 landscape videos for YouTube and websites. Corporate videos, explainer videos, podcast content and UGC-style videos are also covered.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+                <span class="faq-question">Which software do you use for video editing?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-4" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Editing work uses Adobe Premiere Pro and After Effects for core editing and motion graphics, DaVinci Resolve for color grading and correction where required, and CapCut Pro for fast-turnaround short-form content. Sound design, audio mixing, SFX and VFX are included where the project requires them.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
+                <span class="faq-question">Can you edit videos specifically for Meta and Google Ads?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-5" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Yes. Promotional and performance ad videos are edited around campaign objectives such as view-through rate (VTR), conversion rate optimization (CRO), and the action the viewer is expected to take. The editing is planned around how the creative will actually be used in the campaign.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6">
+                <span class="faq-question">Do you provide captions, subtitles, B-roll and motion graphics?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-6" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Yes. Depending on the project, editing can include dynamic captions and subtitles, kinetic typography, strategic B-roll, seamless transitions, lower thirds, motion graphics, SFX and VFX. These elements are used where they improve engagement or communication rather than being added unnecessarily.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-7">
+                <span class="faq-question">How long does video editing take?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-7" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Turnaround depends on the video format and complexity. A short Reel or Short with straightforward cuts generally moves faster than a long-form corporate video or a heavily motion-graphics-driven advertisement. Raw footage quality and the clarity of the brief also have a significant effect on turnaround time.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-8">
+                <span class="faq-question">How much do video editing services cost in Delhi?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-8" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Pricing varies according to video length, format, editing complexity, motion graphics, color grading and required turnaround time. Because these factors can change the cost significantly, an accurate quote is better based on the footage, format and deadline rather than using a flat per-minute price.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-9">
+                <span class="faq-question">Is it better to hire a freelance video editor or a video editing agency?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-9" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>For many content creators, startups and SMEs, a dedicated freelance editor can offer faster turnaround, more consistent editing style and greater flexibility than an agency. An agency can make more sense for very high-volume production requiring multiple editors, but for most Reels, Shorts and campaign video work, a dedicated freelancer can be a practical and cost-effective option.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-10">
+                <span class="faq-question">Do you provide e-commerce product video editing?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-10" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Yes. Product videos and advertisements can be edited specifically for e-commerce platforms and social feeds, with attention to the opening seconds, product presentation, viewer retention and the conversion goal of the creative.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-11">
+                <span class="faq-question">How do you make video editing focused on engagement and retention?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-11" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Editing decisions are made around audience retention rather than visual polish alone. This can include stronger hooks, faster pacing, dynamic captions, B-roll, transitions, kinetic typography and strategically placed CTAs depending on the format and campaign objective.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-12">
+                <span class="faq-question">Why choose a video editor with performance marketing experience?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-12" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Video editing works better when the editor understands what the finished video needs to achieve. Performance marketing experience helps connect editing decisions with metrics such as view-through rate, conversion and brand recall, so Reels, ad creatives and campaign videos are edited with their actual use and objective in mind</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="cta-banner reveal">

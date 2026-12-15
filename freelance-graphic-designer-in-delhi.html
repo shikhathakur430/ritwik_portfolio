@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
@@ -18,15 +18,27 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('ritwik_portfolio_theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) { }
-    })();
-  </script>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .faq-item.is-open .faq-panel {
+      max-height: 600px;
+    }
+
+    .faq-panel-inner {
+      padding: 16px 20px;
+    }
+
+    .faq-panel-inner p {
+      margin: 0;
+    }
+
+    @media (max-width: 680px) {
+      .faq-panel-inner {
+        margin: 0 18px 18px;
+        padding: 14px 16px;
+      }
+    }
+  </style>
 </head>
 
 <body class="service-detail-page">
@@ -110,29 +122,12 @@
             <a href="website-designer-in-delhi.html" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
+        <div class="nav-item"><a href="blogs.html" class="nav-link" data-page="blogs.html">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies.html" class="nav-link" data-page="case-studies.html">Case Studies</a></div>
         <div class="nav-item"><a href="contact.html" class="nav-link" data-page="contact.html">Contact</a></div>
       </nav>
 
       <div class="header-actions">
-        <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch Theme"
-          aria-pressed="false" data-tooltip="Switch Theme" title="Switch Theme">
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="5" />
-            <line x1="12" y1="1" x2="12" y2="3" />
-            <line x1="12" y1="21" x2="12" y2="23" />
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-            <line x1="1" y1="12" x2="3" y2="12" />
-            <line x1="21" y1="12" x2="23" y2="12" />
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-          </svg>
-        </button>
         <div class="header-cta">
           <a href="contact.html" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
@@ -172,6 +167,8 @@
         <a href="website-designer-in-delhi.html">Website Designer in Delhi</a>
       </div>
     </div>
+    <div class="mobile-nav-item"><a href="blogs.html" class="mobile-nav-link" data-page="blogs.html">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies.html" class="mobile-nav-link" data-page="case-studies.html">Case Studies</a></div>
     <div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link" data-page="contact.html">Contact</a>
     </div>
     <div class="mobile-contact-box">
@@ -268,16 +265,125 @@
       <div class="container">
         <div class="section-heading reveal"><h2>Frequently Asked Questions</h2></div>
         <div class="faq-list">
-          <div class="faq-item reveal"><span class="faq-question">How much does a freelance graphic designer charge in Delhi NCR?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">What is the difference between a graphic designer and a branding design consultant?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">What is included in a complete brand identity design package?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">How do I hire the best freelance branding consultant in Delhi?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Why hire a freelance graphic designer instead of a design agency?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Do you design social media creatives and ad creatives, not just logos?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Can you help with a company profile or pitch deck, not just a logo?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Do you offer rebranding services for businesses that already have a logo?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Is packaging and label design part of your branding services?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">What design software and tools do you use for branding projects?</span></div>
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
+              <span class="faq-question">How much does a freelance graphic designer charge in Delhi NCR?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-1" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Freelance graphic design and branding costs vary based on project scope and the deliverables required.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+              <span class="faq-question">What is the difference between a graphic designer and a branding design consultant?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>A graphic designer typically executes individual design pieces, while a branding design consultant defines the broader brand strategy and visual identity system.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+              <span class="faq-question">What is included in a complete brand identity design package?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>A complete package can include logo design, color palette, typography, brand style guide, and core brand collateral.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+              <span class="faq-question">How do I hire the best freelance branding consultant in Delhi?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-4" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Look for someone who understands both branding strategy and how the identity will be used across marketing channels.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
+              <span class="faq-question">Why hire a freelance graphic designer instead of a design agency?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-5" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>A freelance designer usually means working directly with the person doing the design, offering a tighter and more accountable process.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6">
+              <span class="faq-question">Do you design social media creatives and ad creatives, not just logos?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-6" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes. Social media creatives and ad creatives can be designed as part of a consistent visual identity system.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-7">
+              <span class="faq-question">Can you help with a company profile or pitch deck, not just a logo?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-7" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes. Company profiles, brochures, pitch decks, and presentation design are included within the broader design collateral services.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-8">
+              <span class="faq-question">Do you offer rebranding services for businesses that already have a logo?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-8" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes. Rebranding and brand architecture can help businesses that have outgrown their original identity or need repositioning.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-9">
+              <span class="faq-question">Is packaging and label design part of your branding services?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-9" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes. Packaging and label design can be included for product-based brands where packaging is an important brand touchpoint.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-10">
+              <span class="faq-question">What design software and tools do you use for branding projects?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-10" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Design work uses Adobe Creative Cloud including Illustrator, Photoshop and InDesign, along with Figma where needed for collaborative design and layout work.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

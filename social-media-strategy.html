@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
@@ -16,15 +16,27 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('ritwik_portfolio_theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) { }
-    })();
-  </script>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .faq-item.is-open .faq-panel {
+      max-height: 600px;
+    }
+
+    .faq-panel-inner {
+      padding: 16px 20px;
+    }
+
+    .faq-panel-inner p {
+      margin: 0;
+    }
+
+    @media (max-width: 680px) {
+      .faq-panel-inner {
+        margin: 0 18px 18px;
+        padding: 14px 16px;
+      }
+    }
+  </style>
 </head>
 
 <body class="service-detail-page">
@@ -108,29 +120,12 @@
             <a href="website-designer-in-delhi.html" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
+        <div class="nav-item"><a href="blogs.html" class="nav-link" data-page="blogs.html">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies.html" class="nav-link" data-page="case-studies.html">Case Studies</a></div>
         <div class="nav-item"><a href="contact.html" class="nav-link" data-page="contact.html">Contact</a></div>
       </nav>
 
       <div class="header-actions">
-        <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch Theme"
-          aria-pressed="false" data-tooltip="Switch Theme" title="Switch Theme">
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="5" />
-            <line x1="12" y1="1" x2="12" y2="3" />
-            <line x1="12" y1="21" x2="12" y2="23" />
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-            <line x1="1" y1="12" x2="3" y2="12" />
-            <line x1="21" y1="12" x2="23" y2="12" />
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-          </svg>
-        </button>
         <div class="header-cta">
           <a href="contact.html" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
@@ -170,6 +165,8 @@
         <a href="website-designer-in-delhi.html">Website Designer in Delhi</a>
       </div>
     </div>
+    <div class="mobile-nav-item"><a href="blogs.html" class="mobile-nav-link" data-page="blogs.html">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies.html" class="mobile-nav-link" data-page="case-studies.html">Case Studies</a></div>
     <div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link" data-page="contact.html">Contact</a>
     </div>
     <div class="mobile-contact-box">
@@ -307,16 +304,116 @@
           <p>Social media marketing packages in Delhi vary significantly based on the number of platforms managed, whether paid ad management is included (and at what ad spend level), content production needs like Reels and video, and whether influencer marketing is part of the scope. Because pricing is tied so closely to scope and ad budget, an accurate number is only meaningful after a conversation about your specific goals and current channels.</p>
           <h3>Frequently Asked Questions</h3>
           <div class="faq-list">
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Which is the best social media marketing agency in Delhi?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">How much does social media marketing (SMM) cost per month in Delhi?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">What services does a social media marketing agency provide?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Is hiring an SMM agency in Delhi worth it for small businesses?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">What is the difference between social media management and social media advertising?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">How do I choose the right social media marketing consultant in Delhi?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Does Ritwik Sachdeva SMM handle both organic content and paid advertising?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Can social media marketing generate leads for B2B companies, not just B2C brands?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Do you offer influencer marketing as part of SMM services?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">How is success measured in a social media marketing engagement?</span> <span class="faq-chevron" aria-hidden="true">⌄</span></div></div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
+                <span class="faq-question">Which is the best social media marketing agency in Delhi?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-1" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>The right social media marketing agency depends on your business goals, target audience, platforms, and whether you need organic social media, paid advertising, or both.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+                <span class="faq-question">How much does social media marketing (SMM) cost per month in Delhi?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-2" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>SMM pricing varies based on the number of platforms, content requirements, posting frequency, paid advertising, and the level of strategy and management involved.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+                <span class="faq-question">What services does a social media marketing agency provide?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-3" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Services can include social media strategy, content creation, community management, paid social advertising, influencer marketing, social listening, analytics, and performance reporting.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+                <span class="faq-question">Is hiring an SMM agency in Delhi worth it for small businesses?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-4" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>It can be worthwhile when social media needs consistent strategy, content, community management, and paid campaigns that contribute to leads or sales.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
+                <span class="faq-question">What is the difference between social media management and social media advertising?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-5" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Social media management focuses mainly on organic content, posting, community management, and brand presence, while social media advertising focuses on paid campaigns designed to achieve specific business outcomes.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6">
+                <span class="faq-question">How do I choose the right social media marketing consultant in Delhi?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-6" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Look for someone who understands your sales funnel, customer journey, content strategy, conversion tracking, and the business metrics that matter rather than focusing only on followers and engagement.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-7">
+                <span class="faq-question">Does Ritwik Sachdeva SMM handle both organic content and paid advertising?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-7" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Yes. The approach can combine organic social media management with paid advertising so content, audience building, and performance campaigns work together.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-8">
+                <span class="faq-question">Can social media marketing generate leads for B2B companies, not just B2C brands?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-8" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Yes. B2B social media can support lead generation through LinkedIn, targeted content, paid campaigns, thought leadership, and conversion-focused landing pages.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-9">
+                <span class="faq-question">Do you offer influencer marketing as part of SMM services?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-9" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Influencer marketing can be included when it aligns with the brand, target audience, campaign objectives, and overall social media strategy.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-10">
+                <span class="faq-question">How is success measured in a social media marketing engagement?</span>
+                <span class="faq-chevron" aria-hidden="true">⌄</span>
+              </button>
+              <div id="faq-panel-10" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Success can be measured through relevant metrics such as reach, engagement, leads, conversions, cost per lead, ROAS, website traffic, and revenue depending on the campaign objective.</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="cta-banner reveal">

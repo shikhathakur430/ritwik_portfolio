@@ -693,79 +693,6 @@ code {
   gap: 12px;
 }
 
-/* Theme Toggle Button (Sun for Light Mode / Moon for Dark Mode) */
-.theme-toggle-btn {
-  position: relative;
-  width: 42px;
-  height: 42px;
-  border-radius: 14px;
-  border: 1.5px solid var(--border-strong);
-  background-color: var(--bg-secondary);
-  color: var(--accent-secondary);
-  display: inline-grid;
-  place-items: center;
-  cursor: pointer;
-  transition: transform 0.28s var(--transition-smooth), background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
-}
-
-.theme-toggle-btn:hover {
-  transform: translateY(-2px);
-  background-color: var(--accent-primary);
-  border-color: var(--accent-secondary);
-  color: var(--text-main);
-  box-shadow: var(--glow-blue);
-}
-
-.theme-toggle-btn svg {
-  width: 19px;
-  height: 19px;
-  transition: transform 0.35s var(--transition-smooth), opacity 0.25s ease;
-}
-
-.theme-toggle-btn .theme-icon-sun {
-  display: none;
-}
-
-.theme-toggle-btn .theme-icon-moon {
-  display: block;
-}
-
-html[data-theme="light"] .theme-toggle-btn .theme-icon-sun {
-  display: block;
-}
-
-html[data-theme="light"] .theme-toggle-btn .theme-icon-moon {
-  display: none;
-}
-
-.theme-toggle-btn::after {
-  content: attr(data-tooltip);
-  position: absolute;
-  top: calc(100% + 10px);
-  left: 50%;
-  transform: translateX(-50%) translateY(-4px);
-  background-color: var(--bg-secondary);
-  color: var(--text-main);
-  border: 1px solid var(--border-strong);
-  font-family: var(--font-display);
-  font-size: 0.75rem;
-  font-weight: 500;
-  padding: 5px 10px;
-  border-radius: var(--radius-pill);
-  white-space: nowrap;
-  opacity: 0;
-  pointer-events: none;
-  box-shadow: var(--shadow-soft);
-  transition: opacity 0.2s ease, transform 0.2s ease;
-  z-index: 1100;
-}
-
-.theme-toggle-btn:hover::after,
-.theme-toggle-btn:focus-visible::after {
-  opacity: 1;
-  transform: translateX(-50%) translateY(0);
-}
-
 /* Mobile Toggle Button */
 .mobile-toggle {
   display: none;
@@ -3036,37 +2963,12 @@ main {
   .popup-card {
     padding: 24px 18px;
   }
-  .theme-toggle-btn {
-    width: 38px;
-    height: 38px;
-    border-radius: 12px;
-  }
-  .theme-toggle-btn::after {
-    display: none;
-  }
 }
 
 /* ==========================================================================
    LIGHT MODE THEME (Warm Ivory #F7F5F0, Soft Beige #EAE6DF, Deep Sage Green #315B55,
                      Muted Bronze #B28B62, Charcoal #252B2A)
    ========================================================================== */
-html.theme-transitioning,
-html.theme-transitioning body,
-html.theme-transitioning .site-header,
-html.theme-transitioning .hero-showcase,
-html.theme-transitioning .project-card,
-html.theme-transitioning .service-preview-card,
-html.theme-transitioning .why-card,
-html.theme-transitioning .process-step,
-html.theme-transitioning .skill-card,
-html.theme-transitioning .contact-info-card,
-html.theme-transitioning .compact-form-card,
-html.theme-transitioning .popup-card,
-html.theme-transitioning .site-footer,
-html.theme-transitioning .robot-chat-window {
-  transition: background-color 0.32s ease, color 0.32s ease, border-color 0.32s ease, box-shadow 0.32s ease;
-}
-
 html[data-theme="light"] {
   --bg-primary: #F7F5F0;
   --bg-secondary: #EAE6DF;
@@ -3212,14 +3114,12 @@ html[data-theme="light"] .dropdown-badge {
   color: #FFFFFF;
 }
 
-html[data-theme="light"] .theme-toggle-btn,
 html[data-theme="light"] .mobile-toggle {
   background-color: #FFFFFF;
   color: #315B55;
   border-color: rgba(49, 91, 85, 0.25);
 }
 
-html[data-theme="light"] .theme-toggle-btn:hover,
 html[data-theme="light"] .mobile-toggle:hover {
   background-color: #315B55;
   color: #FFFFFF;
@@ -5205,29 +5105,78 @@ html[data-theme="light"] .page-banner {
 }
 
 .floating-dock {
-  left: 16px;
-  bottom: 16px;
-  flex-direction: row;
-  gap: 6px;
-  padding: 6px;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-pill);
-  background-color: var(--bg-secondary);
-  box-shadow: var(--shadow-soft);
-  backdrop-filter: blur(10px);
-}
-
-.dock-btn {
-  width: 34px;
-  height: 34px;
-  border-color: transparent;
+  left: 18px;
+  bottom: 18px;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+  border: none;
+  border-radius: 0;
   background-color: transparent;
   box-shadow: none;
+  backdrop-filter: none;
 }
 
-.dock-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: none;
+.dock-btn,
+html[data-theme="light"] .dock-btn {
+  width: 42px;
+  height: 42px;
+  color: #FFF9F3;
+  border: 1.5px solid rgba(255, 249, 243, 0.32);
+  box-shadow: 0 8px 20px rgba(31, 45, 42, 0.18);
+}
+
+.dock-btn.dock-whatsapp,
+html[data-theme="light"] .dock-btn.dock-whatsapp {
+  background: linear-gradient(135deg, #2E6F5E 0%, #1F5145 100%);
+  border-color: rgba(46, 111, 94, 0.55);
+}
+
+.dock-btn.dock-instagram,
+html[data-theme="light"] .dock-btn.dock-instagram {
+  background: linear-gradient(135deg, #C5A77D 0%, #9E744B 100%);
+  border-color: rgba(178, 139, 98, 0.55);
+}
+
+.dock-btn[href="contact.html"],
+html[data-theme="light"] .dock-btn[href="contact.html"] {
+  background: linear-gradient(135deg, #315B55 0%, #23443F 100%);
+  border-color: rgba(49, 91, 85, 0.55);
+}
+
+.dock-btn#dock-go-up,
+html[data-theme="light"] .dock-btn#dock-go-up {
+  background: linear-gradient(135deg, #52796F 0%, #3F6C65 100%);
+  border-color: rgba(82, 121, 111, 0.55);
+}
+
+.dock-btn:hover,
+html[data-theme="light"] .dock-btn:hover {
+  transform: translateX(4px) scale(1.06);
+  color: #FFFFFF;
+  border-color: rgba(255, 249, 243, 0.72);
+  box-shadow: 0 12px 24px rgba(31, 45, 42, 0.24);
+  filter: brightness(1.07);
+}
+
+.dock-btn.dock-whatsapp:hover,
+html[data-theme="light"] .dock-btn.dock-whatsapp:hover {
+  background: linear-gradient(135deg, #35806C 0%, #255E50 100%);
+}
+
+.dock-btn.dock-instagram:hover,
+html[data-theme="light"] .dock-btn.dock-instagram:hover {
+  background: linear-gradient(135deg, #D0B38B 0%, #AD8055 100%);
+}
+
+.dock-btn[href="contact.html"]:hover,
+html[data-theme="light"] .dock-btn[href="contact.html"]:hover {
+  background: linear-gradient(135deg, #3B6B64 0%, #2B524C 100%);
+}
+
+.dock-btn#dock-go-up:hover,
+html[data-theme="light"] .dock-btn#dock-go-up:hover {
+  background: linear-gradient(135deg, #5E897E 0%, #487B73 100%);
 }
 
 .robot-sticker-btn {
@@ -5378,19 +5327,25 @@ html[data-theme="light"] .page-banner {
 
   .floating-dock {
     left: 10px;
-    bottom: 12px;
-    gap: 4px;
-    padding: 4px;
+    bottom: 14px;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0;
   }
 
-  .dock-btn {
-    width: 32px;
-    height: 32px;
+  .dock-btn,
+  html[data-theme="light"] .dock-btn {
+    width: 36px;
+    height: 36px;
   }
 
   .dock-btn svg {
-    width: 16px;
-    height: 16px;
+    width: 17px;
+    height: 17px;
+  }
+
+  .dock-btn::after {
+    display: none;
   }
 
   .robot-sticker-btn {
@@ -5442,11 +5397,6 @@ html[data-theme="light"] .page-banner {
   .brand-sub {
     font-size: 0.58rem;
     letter-spacing: 0.01em;
-  }
-
-  .theme-toggle-btn {
-    width: 34px;
-    height: 34px;
   }
 
   .mobile-toggle {

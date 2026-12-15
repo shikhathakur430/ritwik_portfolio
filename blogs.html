@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blogs | Ritwik Sachdeva</title>
+  <meta name="description"
+    content="Video Editing Mistakes can make viewers leave even when the idea itself is strong. Most videos don’t lose viewers because the idea was weak — they lose viewers because of how the footage was cut.">
+  <meta property="og:title" content="Blogs | Ritwik Sachdeva">
+  <meta property="og:description"
+    content="Video Editing Mistakes can make viewers leave even when the idea itself is strong. Most videos don’t lose viewers because the idea was weak — they lose viewers because of how the footage was cut.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/project-creative.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .blogs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 30px;
+    }
+
+    .blog-card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-card .project-media a {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .blog-card .project-body {
+      flex: 1;
+    }
+
+    .blog-card .project-body h2 {
+      font-size: clamp(1.25rem, 2vw, 1.5rem);
+      line-height: 1.32;
+      margin-bottom: 12px;
+    }
+
+    .blog-card .project-body h2 a:hover {
+      color: var(--accent-primary);
+    }
+
+    .blog-card .project-actions {
+      margin-top: auto;
+    }
+
+    @media (max-width: 960px) {
+      .blogs-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="site-preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-mark">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 17l6-6 4 4 8-8" />
+        <polyline points="17 7 21 7 21 11" />
+      </svg>
+    </div>
+    <span class="preloader-text">Blogs</span>
+  </div>
+
+  <!-- Fixed Header -->
+  <header id="site-header" class="site-header">
+    <div class="header-topbar">
+      <div class="header-topbar-inner">
+        <div class="topbar-contacts">
+          <a href="tel:9289626986" class="topbar-link" aria-label="Call Ritwik Sachdeva at 9289626986">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span>9289626986</span>
+          </a>
+          <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
+            class="topbar-link" aria-label="Instagram profile ritwik_sachdeva_official">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+            <span>@ritwik_sachdeva_official</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main">
+      <a href="index.html" class="brand-logo" aria-label="Ritwik Sachdeva Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFF9F3" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 19V5h6a4 4 0 0 1 0 8H6" />
+            <path d="M12 13l5 6" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Ritwik Sachdeva</span>
+          <span class="brand-sub">THE BEST MARKETING CONSULTANT IN DELHI</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <div class="nav-item"><a href="index.html" class="nav-link" data-page="index.html">Home</a></div>
+        <div class="nav-item"><a href="about.html" class="nav-link" data-page="about.html">About</a></div>
+        <div class="nav-item has-dropdown">
+          <a href="services.html" class="nav-link" data-page="services.html" aria-haspopup="true">
+            Services
+            <svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </a>
+          <div class="dropdown-menu dropdown-menu-wide" role="menu">
+            <a href="e-commerce-management-services-in-delhi.html" class="dropdown-link" role="menuitem">E-Commerce</a>
+            <a href="freelance-graphic-designer-in-delhi.html" class="dropdown-link" role="menuitem">Graphic Designer</a>
+            <a href="performance-marketing-consultant-in-delhi.html" class="dropdown-link" role="menuitem">Performance Marketing Consultant in Delhi</a>
+            <a href="ppc-expert-in-delhi.html" class="dropdown-link" role="menuitem">PPC Expert in Delhi</a>
+            <a href="product-photography-and-product-shoot-services-in-delhi.html" class="dropdown-link" role="menuitem">Product Shoot Service in Delhi</a>
+            <a href="seo-expert-in-delhi.html" class="dropdown-link" role="menuitem">SEO Expert in Delhi</a>
+            <a href="smo-services-in-delhi.html" class="dropdown-link" role="menuitem">SMO Service in Delhi</a>
+            <a href="social-media-strategy.html" class="dropdown-link" role="menuitem">Social Media Marketing Agency in Delhi</a>
+            <a href="video-editing-services-in-delhi.html" class="dropdown-link" role="menuitem">Video Editing Service in Delhi</a>
+            <a href="brand-strategy.html" class="dropdown-link" role="menuitem">Best Marketing Consultant</a>
+            <a href="website-designer-in-delhi.html" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="blogs.html" class="nav-link active" data-page="blogs.html">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies.html" class="nav-link" data-page="case-studies.html">Case Studies</a></div>
+        <div class="nav-item"><a href="contact.html" class="nav-link" data-page="contact.html">Contact</a></div>
+      </nav>
+
+      <div class="header-actions">
+        <div class="header-cta">
+          <a href="contact.html" class="btn btn-primary btn-sm">Let's Talk</a>
+        </div>
+        <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Open menu" aria-expanded="false"
+          aria-controls="mobile-nav-drawer">
+          <span class="hamburger-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
+    <div class="mobile-nav-item"><a href="index.html" class="mobile-nav-link" data-page="index.html">Home</a></div>
+    <div class="mobile-nav-item"><a href="about.html" class="mobile-nav-link" data-page="about.html">About</a></div>
+    <div class="mobile-nav-item">
+      <div class="mobile-nav-row">
+        <a href="services.html" class="mobile-nav-link" data-page="services.html">Services</a>
+        <button type="button" class="mobile-dropdown-btn" aria-expanded="false" aria-controls="mobile-services-sub"
+          aria-label="Toggle services list">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="6 9 12 15 18 9" />
+          </svg>
+        </button>
+      </div>
+      <div id="mobile-services-sub" class="mobile-submenu">
+        <a href="e-commerce-management-services-in-delhi.html">E-Commerce</a>
+        <a href="freelance-graphic-designer-in-delhi.html">Graphic Designer</a>
+        <a href="performance-marketing-consultant-in-delhi.html">Performance Marketing Consultant in Delhi</a>
+        <a href="ppc-expert-in-delhi.html">PPC Expert in Delhi</a>
+        <a href="product-photography-and-product-shoot-services-in-delhi.html">Product Shoot Service in Delhi</a>
+        <a href="seo-expert-in-delhi.html">SEO Expert in Delhi</a>
+        <a href="smo-services-in-delhi.html">SMO Service in Delhi</a>
+        <a href="social-media-strategy.html">Social Media Marketing Agency in Delhi</a>
+        <a href="video-editing-services-in-delhi.html">Video Editing Service in Delhi</a>
+        <a href="brand-strategy.html">Best Marketing Consultant</a>
+        <a href="website-designer-in-delhi.html">Website Designer in Delhi</a>
+      </div>
+    </div>
+    <div class="mobile-nav-item"><a href="blogs.html" class="mobile-nav-link active" data-page="blogs.html">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies.html" class="mobile-nav-link" data-page="case-studies.html">Case Studies</a></div>
+    <div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link" data-page="contact.html">Contact</a></div>
+    <div class="mobile-contact-box">
+      <a href="tel:9289626986" class="topbar-link">Phone: 9289626986</a>
+      <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
+        class="topbar-link">Instagram: @ritwik_sachdeva_official</a>
+      <a href="contact.html" class="btn btn-primary" style="margin-top:6px;">Book a Consultation</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <span>Blogs</span>
+        </nav>
+        <div class="page-banner-inner">
+          <div>
+            <h1>Blogs</h1>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <div class="blogs-grid">
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="common-video-editing-mistakes-that-reduce-engagement.html"
+                aria-label="Common Video Editing Mistakes That Reduce Engagement">
+                <img src="assets/images/project-creative.jpg"
+                  alt="Common video editing mistakes affecting pacing, hooks, audio, captions, and video engagement">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="common-video-editing-mistakes-that-reduce-engagement.html">Common Video Editing Mistakes That Reduce Engagement</a>
+              </h2>
+              <p>Video Editing Mistakes can make viewers leave even when the idea itself is strong. Most videos don’t lose viewers because the idea was weak — they lose viewers because of how the footage was cut.</p>
+              <div class="project-actions">
+                <a href="common-video-editing-mistakes-that-reduce-engagement.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="reels-vs-long-form-video-what-works-better-for-brand-growth.html"
+                aria-label="Reels vs Long-Form Video: What Works Better for Brand Growth">
+                <img src="assets/images/service-frontend.jpg"
+                  alt="Reels vs long-form video showing how short-form content drives reach and long-form video builds trust and conversions">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="reels-vs-long-form-video-what-works-better-for-brand-growth.html">Reels vs Long-Form Video: What Works Better for Brand Growth</a>
+              </h2>
+              <p>If you’re only going to remember one thing from this piece, remember this: reels drive reach, long-form video drives revenue. The real question isn’t which format wins — it’s which job you’re hiring each one to do.</p>
+              <div class="project-actions">
+                <a href="reels-vs-long-form-video-what-works-better-for-brand-growth.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="why-professional-video-editing-matters-for-brand-content.html"
+                aria-label="Why Professional Video Editing Matters for Brand Content">
+                <img src="assets/images/project-business.jpg"
+                  alt="Professional video editor working on brand content with video editing, color grading, and sound design tools">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="why-professional-video-editing-matters-for-brand-content.html">Why Professional Video Editing Matters for Brand Content</a>
+              </h2>
+              <p>If your brand videos still feel flat even after a good shoot, the problem usually isn’t the footage — it’s the edit. Professional video editing turns raw clips into content that actually holds attention, builds trust, and drives action, which is exactly why more Delhi businesses are turning to video editing services delhi instead of trying to piece things together in-house.</p>
+              <div class="project-actions">
+                <a href="why-professional-video-editing-matters-for-brand-content.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="signs-your-social-media-strategy-needs-professional-help.html"
+                aria-label="Signs Your Social Media Strategy Needs Professional Help">
+                <img src="assets/images/service-landing.jpg"
+                  alt="Social media strategy analysis for improving engagement and business growth in Delhi">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="signs-your-social-media-strategy-needs-professional-help.html">Signs Your Social Media Strategy Needs Professional Help</a>
+              </h2>
+              <p>If your posts are going out on schedule but your follower count hasn’t moved in months, that’s not bad luck — it’s a strategy problem. Stagnant growth, low engagement, and inconsistent branding are the three clearest signals that it’s time to bring in a social media marketing agency in Delhi rather than keep patching things internally.</p>
+              <div class="project-actions">
+                <a href="signs-your-social-media-strategy-needs-professional-help.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="organic-vs-paid-social-media-marketing-whats-the-right-mix.html"
+                aria-label="Organic vs Paid Social Media Marketing: What's the Right Mix">
+                <img src="assets/images/service-responsive.jpg"
+                  alt="Organic vs paid social media marketing strategies for business growth">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="organic-vs-paid-social-media-marketing-whats-the-right-mix.html">Organic vs Paid Social Media Marketing: What's the Right Mix</a>
+              </h2>
+              <p>If you’re only running paid social ads, you’re renting attention. If you’re only posting organically, you’re hoping the algorithm notices you. The right mix of organic vs paid social media almost always beats either one alone — organic builds trust and keeps costs down over time, paid social ads get you in front of the right eyeballs now, while the algorithm is busy deciding whether your brand even deserves reach.</p>
+              <div class="project-actions">
+                <a href="organic-vs-paid-social-media-marketing-whats-the-right-mix.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="how-to-choose-the-right-social-media-marketing-agency-in-delhi.html"
+                aria-label="How to Choose the Right Social Media Marketing Agency in Delhi">
+                <img src="assets/images/project-landing.jpg"
+                  alt="Social media marketing agency in Delhi helping businesses build effective social media strategies">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="how-to-choose-the-right-social-media-marketing-agency-in-delhi.html">How to Choose the Right Social Media Marketing Agency in Delhi</a>
+              </h2>
+              <p>If you’re comparing a social media marketing agency in Delhi, the decision usually comes down to four things: what they’ve actually built before, whether they know the platforms you need (not just Instagram), how honestly they report numbers, and whether they can explain a content strategy beyond “we’ll post consistently.”</p>
+              <div class="project-actions">
+                <a href="how-to-choose-the-right-social-media-marketing-agency-in-delhi.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="common-smo-mistakes-that-hurt-engagement-and-how-to-fix-them.html"
+                aria-label="Common SMO Mistakes That Hurt Engagement (And How to Fix Them)">
+                <img src="assets/images/service-redesign.jpg"
+                  alt="Common SMO Mistakes That Hurt Engagement (And How to Fix Them)">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="common-smo-mistakes-that-hurt-engagement-and-how-to-fix-them.html">Common SMO Mistakes That Hurt Engagement (And How to Fix Them)</a>
+              </h2>
+              <p>Most brands don’t lose engagement because their content is bad — they lose it because of small, repeatable social media optimization errors that quietly cap reach before the algorithm even gets a fair shot at the post.</p>
+              <div class="project-actions">
+                <a href="common-smo-mistakes-that-hurt-engagement-and-how-to-fix-them.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="how-smo-services-improve-brand-visibility-on-social-media.html"
+                aria-label="How SMO Services Improve Brand Visibility on Social Media">
+                <img src="assets/images/project-ecommerce.jpg"
+                  alt="SMO services in Delhi improving brand visibility through social media optimization">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="how-smo-services-improve-brand-visibility-on-social-media.html">How SMO Services Improve Brand Visibility on Social Media</a>
+              </h2>
+              <p>Most brands post on Instagram and Facebook for months and still look invisible next to competitors with half the budget. The gap usually isn’t content quality — it’s structure. Professional smo services in Delhi fix the parts of a social presence that founders rarely audit themselves: profile setup, posting rhythm, hashtag logic, and how the account actually talks back to people.</p>
+              <div class="project-actions">
+                <a href="how-smo-services-improve-brand-visibility-on-social-media.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="what-is-smo-and-how-its-different-from-seo.html"
+                aria-label="What is SMO and How It's Different from SEO">
+                <img src="assets/images/service-webdev.jpg"
+                  alt="SMO and SEO comparison showing social media engagement, search rankings, organic traffic, and brand growth">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="what-is-smo-and-how-its-different-from-seo.html">What is SMO and How It's Different from SEO</a>
+              </h2>
+              <p>Social Media Optimization (SMO) is the process of building your brand’s visibility, engagement, and credibility on social platforms — Instagram, Facebook, LinkedIn, X — so that people discover, trust, and interact with your business without needing to search for it first.</p>
+              <div class="project-actions">
+                <a href="what-is-smo-and-how-its-different-from-seo.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="common-seo-myths-delhi-business-owners-still-believe.html"
+                aria-label="Common SEO Myths Delhi Business Owners Still Believe">
+                <img src="assets/images/hero-workspace.jpg"
+                  alt="Common SEO myths for Delhi business owners compared with modern SEO practices, including keyword stuffing, meta keywords, natural content, and SEO growth.">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="common-seo-myths-delhi-business-owners-still-believe.html">Common SEO Myths Delhi Business Owners Still Believe</a>
+              </h2>
+              <p>SEO Myths for Delhi Business Owners can make it harder to grow your website in search results. Many businesses still follow outdated advice, such as stuffing keywords into every sentence, focusing on meta keywords, or expecting SEO results within a few weeks.</p>
+              <div class="project-actions">
+                <a href="common-seo-myths-delhi-business-owners-still-believe.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="signs-your-website-needs-an-seo-expert-not-a-diy-approach.html"
+                aria-label="Signs Your Website Needs an SEO Expert, Not a DIY Approach">
+                <img src="assets/images/service-ecommerce.jpg"
+                  alt="SEO expert in Delhi helping a business improve website rankings and overcome DIY SEO limitations">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="signs-your-website-needs-an-seo-expert-not-a-diy-approach.html">Signs Your Website Needs an SEO Expert, Not a DIY Approach</a>
+              </h2>
+              <p>You installed an SEO plugin, filled in a few meta descriptions, added some keywords to your headings, and waited. Three months later, your traffic graph looks exactly the same as it did before you started.</p>
+              <div class="project-actions">
+                <a href="signs-your-website-needs-an-seo-expert-not-a-diy-approach.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="how-to-choose-the-right-seo-expert-in-delhi.html"
+                aria-label="How to Choose the Right SEO Expert in Delhi">
+                <img src="assets/images/about-developer.jpg"
+                  alt="Right SEO Expert in Delhi discussing SEO strategy and search rankings with a business owner">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="how-to-choose-the-right-seo-expert-in-delhi.html">How to Choose the Right SEO Expert in Delhi</a>
+              </h2>
+              <p>If you’re evaluating an SEO expert in Delhi, the short answer is this: don’t hire on promises, hire on proof. Ask for real case studies with before-and-after numbers, insist on a transparent breakdown of what work is actually being done each month, confirm the strategy is entirely white hat, and lock in a reporting cadence before you sign anything.</p>
+              <div class="project-actions">
+                <a href="how-to-choose-the-right-seo-expert-in-delhi.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="product-photography-mistakes-that-hurt-online-sales.html"
+                aria-label="Product Photography Mistakes That Hurt Online Sales">
+                <img src="assets/images/service-ecommerce.svg"
+                  alt="Product photography mistakes showing poor lighting and inconsistent backgrounds versus professional ecommerce product photos">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="product-photography-mistakes-that-hurt-online-sales.html">Product Photography Mistakes That Hurt Online Sales</a>
+              </h2>
+              <p>Product Photography Mistakes can have a direct impact on how customers view your products and whether they decide to buy. Poor lighting, inconsistent backgrounds, low-quality images, and missing product angles can make even a high-quality product look less trustworthy.</p>
+              <div class="project-actions">
+                <a href="product-photography-mistakes-that-hurt-online-sales.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="what-to-expect-from-a-professional-product-shoot-in-delhi.html"
+                aria-label="What to Expect From a Professional Product Shoot in Delhi">
+                <img src="assets/images/consulting-workspace.svg"
+                  alt="Professional product Shoot in Delhi showing a photographer capturing a handbag with studio lighting">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="what-to-expect-from-a-professional-product-shoot-in-delhi.html">What to Expect From a Professional Product Shoot in Delhi</a>
+              </h2>
+              <p>If you’ve never booked a professional product shoot before, the biggest surprise is usually how much happens before the camera even comes out. A proper product photography Delhi session isn’t someone snapping a few shots against a white sheet — it’s a structured process covering lighting, styling, angles, and post-production, built specifically for how your product will be used: Amazon listing, Shopify store, Instagram feed, or a print catalog.</p>
+              <div class="project-actions">
+                <a href="what-to-expect-from-a-professional-product-shoot-in-delhi.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="why-professional-product-photography-boosts-ecommerce-sales.html"
+                aria-label="Why Professional Product Photography Boosts Ecommerce Sales">
+                <img src="assets/images/service-marketing.svg"
+                  alt="Professional product photography setup showing a camera, studio lighting, ecommerce product images, and online sales">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="why-professional-product-photography-boosts-ecommerce-sales.html">Why Professional Product Photography Boosts Ecommerce Sales</a>
+              </h2>
+              <p>A shopper can’t touch, smell, or try on anything before they buy online. The photo is the entire pitch — and most sellers still treat it as an afterthought. That gap is exactly why professional product photography moves conversion rates more than almost any other single change on a product page.</p>
+              <div class="project-actions">
+                <a href="why-professional-product-photography-boosts-ecommerce-sales.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="common-ppc-campaign-mistakes-that-drain-your-budget.html"
+                aria-label="Common PPC Campaign Mistakes That Drain Your Budget">
+                <img src="assets/images/service-strategy.svg"
+                  alt="PPC campaign mistakes wasting Google Ads budget, including broad match, no negative keywords, weak landing page, and low Quality Score">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="common-ppc-campaign-mistakes-that-drain-your-budget.html">Common PPC Campaign Mistakes That Drain Your Budget</a>
+              </h2>
+              <p>PPC campaign mistakes can quietly drain your Google Ads budget if they’re not identified and fixed early. If your Google Ads spend keeps climbing but sales don’t move with it, the problem is usually hiding in plain sight.</p>
+              <div class="project-actions">
+                <a href="common-ppc-campaign-mistakes-that-drain-your-budget.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="google-ads-vs-meta-ads-which-works-better-for-delhi-businesses.html"
+                aria-label="Google Ads vs Meta Ads: Which Works Better for Delhi Businesses">
+                <img src="assets/images/service-portfolio.svg"
+                  alt="Google Ads vs Meta Ads for Delhi businesses, comparing search intent, audience targeting, brand awareness, and conversions.">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="google-ads-vs-meta-ads-which-works-better-for-delhi-businesses.html">Google Ads vs Meta Ads: Which Works Better for Delhi Businesses</a>
+              </h2>
+              <p>If you’re running a business in Delhi and have to pick one platform to start with, the honest answer is: it depends on what stage your buyer is at. Google Ads wins when someone is already searching for what you sell — a plumber, a CA, a gym membership near Lajpat Nagar.</p>
+              <div class="project-actions">
+                <a href="google-ads-vs-meta-ads-which-works-better-for-delhi-businesses.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="how-to-choose-the-right-ppc-expert-for-your-business-in-delhi.html"
+                aria-label="How to Choose the Right PPC Expert for Your Business in Delhi">
+                <img src="assets/images/service-maintenance.svg"
+                  alt="PPC Expert in Delhi helping businesses choose the right specialist based on case history, campaign strategy, and transparency">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="how-to-choose-the-right-ppc-expert-for-your-business-in-delhi.html">How to Choose the Right PPC Expert for Your Business in Delhi</a>
+              </h2>
+              <p>PPC Expert in Delhi hiring requires looking at three things: a verifiable case history, a campaign strategy built around your actual numbers (not industry averages), and complete transparency on spend and results.</p>
+              <div class="project-actions">
+                <a href="how-to-choose-the-right-ppc-expert-for-your-business-in-delhi.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="common-performance-marketing-mistakes-that-waste-ad-budget.html"
+                aria-label="Common Performance Marketing Mistakes That Waste Ad Budget">
+                <img src="assets/images/service-redesign.svg"
+                  alt="Common Performance Marketing Mistakes That Waste Ad Budget">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="common-performance-marketing-mistakes-that-waste-ad-budget.html">Common Performance Marketing Mistakes That Waste Ad Budget</a>
+              </h2>
+              <p>Common Performance Marketing Mistakes are one of the biggest reasons ad spend gets wasted. Most wasted ad spend doesn’t come from a bad platform or a stingy algorithm — it comes from performance marketing mistakes that show up early in a campaign and just never get caught.</p>
+              <div class="project-actions">
+                <a href="common-performance-marketing-mistakes-that-waste-ad-budget.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="how-performance-marketing-agencies-track-roi-for-delhi-businesses.html"
+                aria-label="How Performance Marketing Agencies Track ROI for Delhi Businesses">
+                <img src="assets/images/service-marketing.svg"
+                  alt="How Performance Marketing Agencies Track ROI for Delhi Businesses">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="how-performance-marketing-agencies-track-roi-for-delhi-businesses.html">How Performance Marketing Agencies Track ROI for Delhi Businesses</a>
+              </h2>
+              <p>If you’re spending money on ads and can’t say exactly what it returned last month, you don’t have a marketing problem — you have a tracking problem. A performance marketing agency in Delhi earns its fee by tying every rupee spent to a rupee (or more) earned back, using conversion tracking, attribution models, and a running read on CAC versus LTV.</p>
+              <div class="project-actions">
+                <a href="how-performance-marketing-agencies-track-roi-for-delhi-businesses.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="what-is-performance-marketing-and-how-it-differs-from-traditional-advertising.html"
+                aria-label="What is Performance Marketing and How It Differs from Traditional Advertising">
+                <img src="assets/images/service-strategy.svg"
+                  alt="Performance marketing vs traditional advertising comparison showing exposure-based advertising versus measurable results, ROI, leads, and real-time campaign tracking.">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="what-is-performance-marketing-and-how-it-differs-from-traditional-advertising.html">What is Performance Marketing and How It Differs from Traditional Advertising</a>
+              </h2>
+              <p>Performance marketing is a form of digital advertising where you pay only when a specific action happens — a click, a lead, a sale — instead of paying upfront for space or airtime regardless of the outcome.</p>
+              <div class="project-actions">
+                <a href="what-is-performance-marketing-and-how-it-differs-from-traditional-advertising.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="how-to-choose-the-right-branding-consultant-in-delhi.html"
+                aria-label="How to Choose the Right Branding Consultant in Delhi">
+                <img src="assets/images/consulting-workspace.svg"
+                  alt="Branding consultant in Delhi helping a business develop brand strategy, visual identity, packaging, and consistent branding.">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="how-to-choose-the-right-branding-consultant-in-delhi.html">How to Choose the Right Branding Consultant in Delhi</a>
+              </h2>
+              <p>If you’re searching for a branding consultant in Delhi, you’ve probably already sat through a few calls where every agency says the same thing — “we do branding, logo design, strategy, everything.” The real question isn’t who says they can do it.</p>
+              <div class="project-actions">
+                <a href="how-to-choose-the-right-branding-consultant-in-delhi.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="why-branding-design-matters-more-than-a-logo-for-delhi-businesses.html"
+                aria-label="Why Branding Design Matters More Than a Logo for Delhi Businesses">
+                <img src="assets/images/service-redesign.svg"
+                  alt="Branding design matters more than a logo for Delhi businesses, showing the difference between logo-only branding and a complete brand identity.">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="why-branding-design-matters-more-than-a-logo-for-delhi-businesses.html">Why Branding Design Matters More Than a Logo for Delhi Businesses</a>
+              </h2>
+              <p>Most Delhi business owners think branding is done once they’ve paid someone ₹5,000 for a logo on Fiverr. It isn’t. A logo is one asset inside a much bigger system — and if that system doesn’t exist, the logo ends up looking like a sticker slapped on a shop that has nothing else going for it.</p>
+              <div class="project-actions">
+                <a href="why-branding-design-matters-more-than-a-logo-for-delhi-businesses.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="ecommerce-management-vs-ecommerce-marketing-whats-the-difference.html"
+                aria-label="Ecommerce Management vs Ecommerce Marketing: What's the Difference">
+                <img src="assets/images/service-ecommerce.svg"
+                  alt="E-commerce management and marketing comparison showing operations, inventory, logistics, order fulfillment, SEO, PPC, social media, content creation, and customer retention.">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="ecommerce-management-vs-ecommerce-marketing-whats-the-difference.html">Ecommerce Management vs Ecommerce Marketing: What's the Difference</a>
+              </h2>
+              <p>If your online store has plenty of traffic but orders still feel unpredictable, or your ad campaigns look great on paper but returns keep eating your margin, you’re probably mixing up two very different jobs: ecommerce management and ecommerce marketing.</p>
+              <div class="project-actions">
+                <a href="ecommerce-management-vs-ecommerce-marketing-whats-the-difference.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="common-ecommerce-management-mistakes-delhi-brands-make.html"
+                aria-label="Common Ecommerce Management Mistakes Delhi Brands Make">
+                <img src="assets/images/project-ecommerce.jpg"
+                  alt="Infographic showing 4 common ecommerce management mistakes: stock mismanagement, slow order fulfillment, poor customer service, and ignoring analytics">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="common-ecommerce-management-mistakes-delhi-brands-make.html">Common Ecommerce Management Mistakes Delhi Brands Make</a>
+              </h2>
+              <p>Most ecommerce management mistakes don’t show up as one big disaster — they show up as a slow leak. A few orders shipped late, a stockout on your best-seller during a sale, a support ticket that sat for two days.</p>
+              <div class="project-actions">
+                <a href="common-ecommerce-management-mistakes-delhi-brands-make.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="how-ecommerce-management-services-help-online-stores-grow-in-delhi.html"
+                aria-label="How Ecommerce Management Services Help Online Stores Grow in Delhi">
+                <img src="assets/images/service-ecommerce.jpg"
+                  alt="Ecommerce management services dashboard showing total orders, sales, and returns across Amazon, Flipkart, Meesho and Shopify">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="how-ecommerce-management-services-help-online-stores-grow-in-delhi.html">How Ecommerce Management Services Help Online Stores Grow in Delhi</a>
+              </h2>
+              <p>Running an online store sounds simple until you’re the one doing it — updating stock across three marketplaces at midnight, replying to a customer’s “where is my order” message while another one asks for a refund, and realizing you haven’t looked at your ad spend in two weeks.</p>
+              <div class="project-actions">
+                <a href="how-ecommerce-management-services-help-online-stores-grow-in-delhi.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card blog-card reveal">
+            <div class="project-media">
+              <a href="signs-your-brand-identity-needs-a-redesign.html"
+                aria-label="Signs Your Brand Identity Needs a Redesign">
+                <img src="assets/images/service-redesign.svg"
+                  alt="Signs your brand identity needs a redesign, showing outdated branding compared with a modern and consistent brand identity.">
+              </a>
+            </div>
+            <div class="project-body">
+              <h2>
+                <a href="signs-your-brand-identity-needs-a-redesign.html">Signs Your Brand Identity Needs a Redesign</a>
+              </h2>
+              <p>Your logo hasn’t changed in eight years, but your business has changed completely. That gap — between what your brand looks like and what it actually does now — is usually the first real clue that a brand identity redesign is overdue, not a “someday” project.</p>
+              <div class="project-actions">
+                <a href="signs-your-brand-identity-needs-a-redesign.html" class="btn btn-primary btn-sm">Read More</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">Ritwik Sachdeva</div>
+          <p class="footer-desc">Digital Marketing Strategist &amp; Consultant helping businesses grow through SEO,
+            Social Media and Digital Marketing.</p>
+          <div class="footer-social-links" aria-label="Social Media Links">
+            <a href="https://www.facebook.com/profile.php?id=61571461323750" target="_blank" rel="noopener noreferrer"
+              class="footer-social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
+              class="footer-social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/ritwik-sachdeva-3595081ba/" target="_blank" rel="noopener noreferrer"
+              class="footer-social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Services</h3>
+          <ul class="footer-links">
+            <li><a href="brand-strategy.html">Marketing Consultant</a></li>
+            <li><a href="e-commerce-management-services-in-delhi.html">E-Commerce</a></li>
+            <li><a href="freelance-graphic-designer-in-delhi.html">Graphic Designer</a></li>
+            <li><a href="performance-marketing-consultant-in-delhi.html">Performance Marketing</a></li>
+            <li><a href="ppc-expert-in-delhi.html">PPC</a></li>
+            <li><a href="content-marketing.html">Content Marketing</a></li>
+            <li><a href="conversion-funnel-audits.html">Conversion &amp; Funnel Audits</a></li>
+            <li><a href="market-audience-research.html">Market &amp; Audience Research</a></li>
+            <li><a href="retainer-advisory.html">Retainer Advisory</a></li>
+            <li><a href="product-photography-and-product-shoot-services-in-delhi.html">Product Shoot</a></li>
+            <li><a href="seo-expert-in-delhi.html">SEO</a></li>
+            <li><a href="smo-services-in-delhi.html">SMO</a></li>
+            <li><a href="social-media-strategy.html">Social Media Marketing</a></li>
+            <li><a href="video-editing-services-in-delhi.html">Video Editor</a></li>
+            <li><a href="website-designer-in-delhi.html">Website Designer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Let's Connect</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:Info@ritwiksachdeva.in">Info@ritwiksachdeva.in</a></li>
+            <li><a href="tel:9289626986">9289626986</a></li>
+            <li><span class="footer-connect-text">Delhi, India</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ritwik Sachdeva. Social Media Marketing Strategist &amp; Consultant, Delhi, India.</span>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="floating-dock" aria-label="Quick Contact and Scroll Actions">
+    <a href="https://wa.me/919289626986" target="_blank" rel="noopener noreferrer" class="dock-btn dock-whatsapp"
+      data-tooltip="WhatsApp Chat" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path
+          d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+        <path
+          d="M9.5 8.8c.3-.3.7-.3 1 0l1 1.2c.2.2.2.6 0 .8l-.5.5c.4.8 1.1 1.5 1.9 1.9l.5-.5c.2-.2.6-.2.8 0l1.2 1c.3.3.3.7 0 1l-.6.6c-.5.5-1.3.7-2 .4-1.8-.6-3.4-2.2-4-4-.3-.7-.1-1.5.4-2l.3-.9z" />
+      </svg>
+    </a>
+    <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer"
+      class="dock-btn dock-instagram" data-tooltip="Instagram" aria-label="Open Instagram Profile">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+      </svg>
+    </a>
+    <a href="contact.html" class="dock-btn" data-tooltip="Contact Page" aria-label="Go to Contact Page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+        <polyline points="22,6 12,13 2,6" />
+      </svg>
+    </a>
+    <button type="button" id="dock-go-up" class="dock-btn" data-tooltip="Go Up" aria-label="Scroll to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round">
+        <line x1="12" y1="19" x2="12" y2="5" />
+        <polyline points="5 12 12 5 19 12" />
+      </svg>
+    </button>
+  </aside>
+
+  <script src="js/main.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/popup.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+
+</html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
@@ -18,15 +18,27 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('ritwik_portfolio_theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) { }
-    })();
-  </script>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .faq-item.is-open .faq-panel {
+      max-height: 600px;
+    }
+
+    .faq-panel-inner {
+      padding: 16px 20px;
+    }
+
+    .faq-panel-inner p {
+      margin: 0;
+    }
+
+    @media (max-width: 680px) {
+      .faq-panel-inner {
+        margin: 0 18px 18px;
+        padding: 14px 16px;
+      }
+    }
+  </style>
 </head>
 
 <body class="service-detail-page">
@@ -110,29 +122,12 @@
             <a href="website-designer-in-delhi.html" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
+        <div class="nav-item"><a href="blogs.html" class="nav-link" data-page="blogs.html">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies.html" class="nav-link" data-page="case-studies.html">Case Studies</a></div>
         <div class="nav-item"><a href="contact.html" class="nav-link" data-page="contact.html">Contact</a></div>
       </nav>
 
       <div class="header-actions">
-        <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch Theme"
-          aria-pressed="false" data-tooltip="Switch Theme" title="Switch Theme">
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="5" />
-            <line x1="12" y1="1" x2="12" y2="3" />
-            <line x1="12" y1="21" x2="12" y2="23" />
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-            <line x1="1" y1="12" x2="3" y2="12" />
-            <line x1="21" y1="12" x2="23" y2="12" />
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-          </svg>
-        </button>
         <div class="header-cta">
           <a href="contact.html" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
@@ -172,6 +167,8 @@
         <a href="website-designer-in-delhi.html">Website Designer in Delhi</a>
       </div>
     </div>
+    <div class="mobile-nav-item"><a href="blogs.html" class="mobile-nav-link" data-page="blogs.html">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies.html" class="mobile-nav-link" data-page="case-studies.html">Case Studies</a></div>
     <div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link" data-page="contact.html">Contact</a>
     </div>
     <div class="mobile-contact-box">
@@ -284,18 +281,149 @@
       <div class="container">
         <div class="section-heading reveal"><h2>Frequently Asked Questions</h2></div>
         <div class="faq-list">
-          <div class="faq-item reveal"><span class="faq-question">What does an e-commerce management service include?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Which e-commerce platforms do you manage?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Do you provide Amazon and Flipkart account management?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Do you manage Amazon PPC and Sponsored Products?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Can you help with Amazon account suspension and Plan of Action (POA)?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Do you provide Shopify store management?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Can you integrate Shopify with Indian payment and logistics providers?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">How can e-commerce management reduce RTO and DTO?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Do you manage inventory and stock synchronization across multiple marketplaces?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Is e-commerce management better than hiring an in-house manager?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">How much do e-commerce management services cost in Delhi?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Why choose an e-commerce management partner with digital marketing and PPC experience?</span></div>
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
+              <span class="faq-question">What does an e-commerce management service include?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-1" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>E-commerce management can cover product cataloging and SKU mapping, PPC and advertising management, inventory forecasting and stock synchronization, account health monitoring, order fulfillment coordination, and ongoing store or marketplace maintenance. The exact scope depends on the platforms involved and your business requirements.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+              <span class="faq-question">Which e-commerce platforms do you manage?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>E-commerce management can cover Amazon Seller Central, Flipkart Seller Hub, Meesho, Myntra, Shopify, and selected Quick Commerce platforms such as Blinkit, Zepto, and Instamart, depending on the requirements of the business.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+              <span class="faq-question">Do you provide Amazon and Flipkart account management?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes. Amazon and Flipkart account management can include cataloging, SKU mapping, PPC and sponsored product management, Buy Box or Featured Offer optimization, A+ Content, Brand Registry support, inventory coordination, account health monitoring, and RTO/DTO reduction.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+              <span class="faq-question">Do you manage Amazon PPC and Sponsored Products?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-4" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes. PPC and Sponsored Products management is focused on measurable performance such as Return on Ad Spend (ROAS), rather than visibility alone. Campaign structure, targeting, budgets, and performance are managed according to the account’s goals.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
+              <span class="faq-question">Can you help with Amazon account suspension and Plan of Action (POA)?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-5" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes. The process involves understanding the specific policy issue, correcting the underlying problem, and preparing a clear, evidence-backed Plan of Action for appeal. Reinstatement is not guaranteed and ultimately depends on the platform’s review process.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6">
+              <span class="faq-question">Do you provide Shopify store management?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-6" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes. Shopify management can include app integrations, payment gateway setup such as Razorpay and Cashfree, Meta and Google Ads tracking integration, catalog and inventory management, ongoing maintenance, and conversion rate optimization.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-7">
+              <span class="faq-question">Can you integrate Shopify with Indian payment and logistics providers?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-7" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes. Shopify management can include payment gateway integrations such as Razorpay and Cashfree, along with logistics integrations using providers such as Shiprocket and Delhivery to automate shipping and tracking.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-8">
+              <span class="faq-question">How can e-commerce management reduce RTO and DTO?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-8" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>RTO and DTO can be reduced through better catalog accuracy, correct sizing and product information, images that accurately represent the product, COD verification, and clear descriptions that set realistic expectations before purchase.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-9">
+              <span class="faq-question">Do you manage inventory and stock synchronization across multiple marketplaces?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-9" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes. Multi-channel management focuses on keeping catalog data, pricing, and stock levels consistent across platforms so that sales on one channel do not create avoidable stock-outs or pricing mismatches on another.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-10">
+              <span class="faq-question">Is e-commerce management better than hiring an in-house manager?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-10" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>It depends on the size and complexity of the business. An in-house manager can make sense when order volume and catalog size justify a full-time role. For many growing sellers and D2C brands, outsourcing can provide access to a broader skill set covering PPC, cataloging, account health, and CRO without the cost of a dedicated full-time hire.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-11">
+              <span class="faq-question">How much do e-commerce management services cost in Delhi?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-11" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>E-commerce management can be priced as a flat monthly retainer, a percentage of revenue or GMV, or a hybrid model. Pricing depends on the number of platforms, catalog size, complexity, and whether the engagement includes services such as PPC and CRO. An accurate structure is best determined after reviewing the current setup and goals.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-12">
+              <span class="faq-question">Why choose an e-commerce management partner with digital marketing and PPC experience?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-12" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>E-commerce performance depends on more than account maintenance. Experience across digital marketing and PPC helps connect catalog quality, advertising, conversion, and overall account performance instead of treating each area separately. This is particularly useful when managing Amazon, Flipkart, and Shopify advertising campaigns alongside day-to-day account operations.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

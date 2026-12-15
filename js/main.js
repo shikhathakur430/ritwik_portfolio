@@ -7,7 +7,7 @@
   'use strict';
 
   document.addEventListener('DOMContentLoaded', () => {
-    initThemeToggle();
+    enforceLightTheme();
     initPreloader();
     initHeaderAndNav();
     initTypingAnimation();
@@ -19,55 +19,14 @@
     initFaqAccordion();
   });
 
-  /* 0. Theme Toggle & Persistence (Default: Dark Mode) */
-  function initThemeToggle() {
+  /* 0. Permanent Light Theme */
+  function enforceLightTheme() {
     const STORAGE_KEY = 'ritwik_portfolio_theme';
-    const root = document.documentElement;
-    const toggleBtn = document.getElementById('theme-toggle-btn');
-
-    const getStoredTheme = () => {
-      try {
-        const saved = window.localStorage.getItem(STORAGE_KEY);
-        return saved === 'light' || saved === 'dark' ? saved : 'dark';
-      } catch (err) {
-        return 'dark';
-      }
-    };
-
-    const applyTheme = (theme, animate) => {
-      if (animate) {
-        root.classList.add('theme-transitioning');
-        window.setTimeout(() => root.classList.remove('theme-transitioning'), 360);
-      }
-
-      if (theme === 'light') {
-        root.setAttribute('data-theme', 'light');
-      } else {
-        root.setAttribute('data-theme', 'dark');
-      }
-
-      if (toggleBtn) {
-        const isLight = theme === 'light';
-        toggleBtn.setAttribute('aria-pressed', String(isLight));
-        toggleBtn.setAttribute('aria-label', isLight ? 'Switch Theme (Current: Light Mode)' : 'Switch Theme (Current: Dark Mode)');
-      }
-
-      try {
-        window.localStorage.setItem(STORAGE_KEY, theme);
-      } catch (err) {
-        // Ignore storage restrictions
-      }
-    };
-
-    // Sync initial attribute and button aria state cleanly
-    applyTheme(getStoredTheme(), false);
-
-    if (toggleBtn) {
-      toggleBtn.addEventListener('click', () => {
-        const current = root.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-        const next = current === 'light' ? 'dark' : 'light';
-        applyTheme(next, true);
-      });
+    document.documentElement.setAttribute('data-theme', 'light');
+    try {
+      window.localStorage.setItem(STORAGE_KEY, 'light');
+    } catch (err) {
+      // Ignore storage restrictions
     }
   }
 

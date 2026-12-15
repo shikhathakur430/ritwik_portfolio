@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
@@ -16,15 +16,27 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('ritwik_portfolio_theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) { }
-    })();
-  </script>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .faq-item.is-open .faq-panel {
+      max-height: 600px;
+    }
+
+    .faq-panel-inner {
+      padding: 16px 20px;
+    }
+
+    .faq-panel-inner p {
+      margin: 0;
+    }
+
+    @media (max-width: 680px) {
+      .faq-panel-inner {
+        margin: 0 18px 18px;
+        padding: 14px 16px;
+      }
+    }
+  </style>
 </head>
 
 <body class="service-detail-page">
@@ -108,29 +120,12 @@
             <a href="website-designer-in-delhi.html" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
+        <div class="nav-item"><a href="blogs.html" class="nav-link" data-page="blogs.html">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies.html" class="nav-link" data-page="case-studies.html">Case Studies</a></div>
         <div class="nav-item"><a href="contact.html" class="nav-link" data-page="contact.html">Contact</a></div>
       </nav>
 
       <div class="header-actions">
-        <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch Theme"
-          aria-pressed="false" data-tooltip="Switch Theme" title="Switch Theme">
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="5" />
-            <line x1="12" y1="1" x2="12" y2="3" />
-            <line x1="12" y1="21" x2="12" y2="23" />
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-            <line x1="1" y1="12" x2="3" y2="12" />
-            <line x1="21" y1="12" x2="23" y2="12" />
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-          </svg>
-        </button>
         <div class="header-cta">
           <a href="contact.html" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
@@ -170,6 +165,8 @@
         <a href="website-designer-in-delhi.html">Website Designer in Delhi</a>
       </div>
     </div>
+    <div class="mobile-nav-item"><a href="blogs.html" class="mobile-nav-link" data-page="blogs.html">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies.html" class="mobile-nav-link" data-page="case-studies.html">Case Studies</a></div>
     <div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link" data-page="contact.html">Contact</a>
     </div>
     <div class="mobile-contact-box">
@@ -250,16 +247,125 @@
         <p>Good product photography isn’t just about a nice-looking image – it’s about images built to meet marketplace compliance, reduce returns from mismatched expectations, and actually improve click-through and conversion. If that’s the kind of results-oriented approach you’re looking for, Ritwik Sachdeva is a strong choice, particularly given the added advantage of hands-on e-commerce and digital marketing experience – meaning the photography is planned with how it’ll actually perform on a listing or ad, not shot in isolation from that context.</p>
         <h3>Frequently Asked Questions</h3>
         <div class="faq-list">
-          <div class="faq-item reveal"><span class="faq-question">Which is the best product photography studio in Delhi?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">How much does a commercial product photoshoot cost in Delhi?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">What is included in a complete product photoshoot package?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Do you provide props and model casting for product shoots?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">What is the difference between tabletop, flat lay, and lifestyle product shoots?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Can you shoot pure white background images compliant with Amazon guidelines?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Do you offer on-site shoots at factories or warehouses?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">How many edited high-resolution images are provided per SKU?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">Can you design Amazon A+ Content and EBC banners?</span></div>
-          <div class="faq-item reveal"><span class="faq-question">What is the typical delivery turnaround for product photography?</span></div>
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
+              <span class="faq-question">Which is the best product photography studio in Delhi?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-1" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>The right fit depends on your product type and shoot volume, but if you want photography planned around actual listing and conversion performance – not just visual polish – Ritwik Sachdeva is a strong choice, backed by combined experience in product photography and e-commerce marketing.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+              <span class="faq-question">How much does a commercial product photoshoot cost in Delhi?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>It depends on whether you need per-image or per-day pricing, shoot complexity (plain white background vs. styled or model shoots), and total SKU volume. An accurate estimate is best worked out after understanding your catalog size and shoot type.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+              <span class="faq-question">What is included in a complete product photoshoot package?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Typically the shoot itself, styling and prop support where needed, professional lighting and equipment, and full post-production – clipping, color correction, and retouching – with files delivered ready for upload to your specific platform.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+              <span class="faq-question">Do you provide props and model casting for product shoots?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-4" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes – prop styling for flat lay and tabletop shoots, and model casting for lifestyle and editorial shoots, are available as part of the service, planned around your product and brand direction.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
+              <span class="faq-question">What is the difference between tabletop, flat lay, and lifestyle product shoots?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-5" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Tabletop and flat lay shoots focus purely on the product, styled and composed without a model – good for clean catalog and marketplace images. Lifestyle shoots place the product in context, often with a model, better suited for brand storytelling and social content than pure listing images.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6">
+              <span class="faq-question">Can you shoot pure white background images compliant with Amazon guidelines?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-6" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes – white background shoots are done to marketplace specifications, including frame fill and background compliance requirements for Amazon and similar platforms.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-7">
+              <span class="faq-question">Do you offer on-site shoots at factories or warehouses?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-7" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes – for manufacturers and wholesalers with bulky or large-volume inventory, on-site shoots are available as an alternative to transporting products to a studio.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-8">
+              <span class="faq-question">How many edited high-resolution images are provided per SKU?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-8" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>This depends on the shoot type and package – simple listing shots typically include multiple angles per SKU, while styled or lifestyle shoots are scoped based on your specific catalog and platform needs. Exact deliverable counts are confirmed during project planning.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-9">
+              <span class="faq-question">Can you design Amazon A+ Content and EBC banners?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-9" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Yes – for sellers with Amazon Brand Registry, A+ Content and Enhanced Brand Content banners, along with infographic and feature callout images, are available alongside standard product photography.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-10">
+              <span class="faq-question">What is the typical delivery turnaround for product photography?</span>
+              <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div id="faq-panel-10" class="faq-panel" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <p>Turnaround depends on shoot volume and retouching complexity, and is confirmed upfront during project planning so it can be aligned with your listing or launch timeline.</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>

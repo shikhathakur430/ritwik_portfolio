@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 
 <head>
   <meta charset="UTF-8">
@@ -16,15 +16,27 @@
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
     rel="stylesheet">
-  <script>
-    (function () {
-      try {
-        var t = localStorage.getItem('ritwik_portfolio_theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) { }
-    })();
-  </script>
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .faq-item.is-open .faq-panel {
+      max-height: 600px;
+    }
+
+    .faq-panel-inner {
+      padding: 16px 20px;
+    }
+
+    .faq-panel-inner p {
+      margin: 0;
+    }
+
+    @media (max-width: 680px) {
+      .faq-panel-inner {
+        margin: 0 18px 18px;
+        padding: 14px 16px;
+      }
+    }
+  </style>
 </head>
 
 <body class="service-detail-page">
@@ -108,29 +120,12 @@
             <a href="website-designer-in-delhi.html" class="dropdown-link" role="menuitem">Website Designer in Delhi</a>
           </div>
         </div>
+        <div class="nav-item"><a href="blogs.html" class="nav-link" data-page="blogs.html">Blogs</a></div>
+        <div class="nav-item"><a href="case-studies.html" class="nav-link" data-page="case-studies.html">Case Studies</a></div>
         <div class="nav-item"><a href="contact.html" class="nav-link" data-page="contact.html">Contact</a></div>
       </nav>
 
       <div class="header-actions">
-        <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Switch Theme"
-          aria-pressed="false" data-tooltip="Switch Theme" title="Switch Theme">
-          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="5" />
-            <line x1="12" y1="1" x2="12" y2="3" />
-            <line x1="12" y1="21" x2="12" y2="23" />
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-            <line x1="1" y1="12" x2="3" y2="12" />
-            <line x1="21" y1="12" x2="23" y2="12" />
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-          </svg>
-        </button>
         <div class="header-cta">
           <a href="contact.html" class="btn btn-primary btn-sm">Let's Talk</a>
         </div>
@@ -170,6 +165,8 @@
         <a href="website-designer-in-delhi.html">Website Designer in Delhi</a>
       </div>
     </div>
+    <div class="mobile-nav-item"><a href="blogs.html" class="mobile-nav-link" data-page="blogs.html">Blogs</a></div>
+    <div class="mobile-nav-item"><a href="case-studies.html" class="mobile-nav-link" data-page="case-studies.html">Case Studies</a></div>
     <div class="mobile-nav-item"><a href="contact.html" class="mobile-nav-link" data-page="contact.html">Contact</a>
     </div>
     <div class="mobile-contact-box">
@@ -277,12 +274,72 @@
           <p>Monthly SMO packages in Delhi vary based on the number of platforms managed, whether it includes content creation or strategy and optimization only, posting frequency, and whether the scope includes ongoing community management. Rather than quote a flat number that wouldn’t reflect your actual channel mix and goals, the more accurate approach is a short conversation about which platforms matter for your business and what “results” should actually mean for you – traffic, leads, or brand visibility.</p>
           <h3>Frequently Asked Questions</h3>
           <div class="faq-list">
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">What is included in SMO (Social Media Optimization) services?</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">How much do SMO services cost in Delhi?</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">What is the difference between SMO and SMM?</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">How does Social Media Optimization help in SEO ranking?</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">Why should I hire an SMO consultant instead of doing it myself?</span></div></div>
-            <div class="faq-item reveal"><div class="faq-trigger"><span class="faq-question">How long does it take to see results from organic SMO?</span></div></div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
+                <span class="faq-question">What is included in SMO (Social Media Optimization) services?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="faq-panel-1" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Typically a social media audit, profile and bio optimization across platforms, hashtag strategy, content calendar planning, visual brand consistency, and ongoing engagement and community management. The exact scope depends on how many platforms are involved and whether content creation is included.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+                <span class="faq-question">How much do SMO services cost in Delhi?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="faq-panel-2" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>It depends on the number of platforms, whether content creation is included, posting frequency, and scope of community management. Most SMO consultants will only be able to quote accurately after understanding your current profiles and goals.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+                <span class="faq-question">What is the difference between SMO and SMM?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="faq-panel-3" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>SMO is the organic, foundational work of optimizing profiles, branding, and content for discoverability and trust. SMM is the broader marketing activity — including paid promotion — often built on top of a well-optimized SMO foundation.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+                <span class="faq-question">How does Social Media Optimization help in SEO ranking?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="faq-panel-4" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>It's not a direct ranking factor, but optimized profiles rank for brand searches, consistent branding supports overall brand trust and authority signals, and social traffic to a website is a real channel that complements organic search performance.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
+                <span class="faq-question">Why should I hire an SMO consultant instead of doing it myself?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="faq-panel-5" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Posting content isn't the hard part — strategy, platform-specific optimization, and reading engagement data to adjust course usually are. A consultant also brings an outside view of what's working for comparable brands in your market.</p>
+                </div>
+              </div>
+            </div>
+            <div class="faq-item reveal">
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6">
+                <span class="faq-question">How long does it take to see results from organic SMO?</span>
+                <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div id="faq-panel-6" class="faq-panel" aria-hidden="true">
+                <div class="faq-panel-inner">
+                  <p>Profile and branding fixes show up immediately; engagement improvements typically build over one to three months; meaningful organic reach and follower growth usually takes several months of consistent execution. Organic growth is inherently slower than paid — that's expected, not a red flag</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
         <div class="cta-banner reveal">
