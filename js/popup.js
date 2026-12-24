@@ -181,13 +181,14 @@
     }
   }
 
-  function handlePopupSubmit(form) {
+  async function handlePopupSubmit(form) {
     const nameEl = form.querySelector('[name="name"]');
     const emailEl = form.querySelector('[name="email"]');
     const phoneEl = form.querySelector('[name="phone"]');
     const typeEl = form.querySelector('[name="website_type"]');
     const msgEl = form.querySelector('[name="message"]');
     const feedback = form.querySelector('.form-feedback');
+    const submitBtn = form.querySelector('button[type="submit"]');
 
     [nameEl, emailEl, phoneEl].forEach((el) => el && clearError(el));
 
@@ -234,17 +235,54 @@
     const body = encodeURIComponent(bodyLines.join('\n'));
     const mailtoUrl = `mailto:${OWNER_EMAIL}?subject=${subject}&body=${body}`;
 
-    if (feedback) {
-      feedback.className = 'form-feedback is-success';
-      feedback.innerHTML =
-        `Thank you, <strong>${escapeHtml(nameVal)}</strong>! Your inquiry is ready to send to <strong>${OWNER_EMAIL}</strong>. ` +
-        `<a href="${mailtoUrl}" style="text-decoration:underline;font-weight:600;color:inherit;">Click here if your mail app did not open automatically</a>.`;
-    }
+    const formData = new FormData(form);
+    formData.set('source_form', 'popup');
+    formData.set('page_url', window.location.pathname || '');
 
-    form.reset();
-    window.setTimeout(() => {
-      window.location.href = mailtoUrl;
-    }, 120);
+    if (submitBtn) submitBtn.disabled = true;
+
+    try {
+      const res = await fetch('submit-enquiry.php', {
+        method: 'POST',
+        body: formData
+      });
+      const contentType = res.headers.get('content-type') || '';
+      if (!contentType.includes('application/json')) {
+        throw new Error('non-json-response');
+      }
+      const data = await res.json();
+      if (res.ok && data && data.ok) {
+        if (feedback) {
+          feedback.className = 'form-feedback is-success';
+          feedback.innerHTML =
+            `Thank you, <strong>${escapeHtml(nameVal)}</strong>! Your inquiry has been saved and Ritwik&rsquo;s team will reach out shortly.`;
+        }
+        form.reset();
+      } else if (res.status === 422 && data && data.message) {
+        if (feedback) {
+          feedback.className = 'form-feedback is-error';
+          feedback.textContent = data.message;
+        }
+      } else if (feedback) {
+        feedback.className = 'form-feedback is-error';
+        feedback.innerHTML =
+          `${escapeHtml((data && data.message) || 'Could not save to database.')} ` +
+          `<a href="${mailtoUrl}" style="text-decoration:underline;font-weight:600;color:inherit;">Send via your email app instead</a>.`;
+      }
+    } catch (err) {
+      if (feedback) {
+        feedback.className = 'form-feedback is-success';
+        feedback.innerHTML =
+          `Thank you, <strong>${escapeHtml(nameVal)}</strong>! Your inquiry is ready to send to <strong>${OWNER_EMAIL}</strong>. ` +
+          `<a href="${mailtoUrl}" style="text-decoration:underline;font-weight:600;color:inherit;">Click here if your mail app did not open automatically</a>.`;
+      }
+      form.reset();
+      window.setTimeout(() => {
+        window.location.href = mailtoUrl;
+      }, 120);
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
   }
 
   function escapeHtml(str) {

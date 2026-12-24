@@ -1,0 +1,6 @@
+DirectoryIndex index.php
+Options -Indexes
+
+<FilesMatch "\.(sql|log)$">
+    Require all denied
+</FilesMatch>

@@ -67,10 +67,14 @@
     }
 
     // Active page highlight fallback
-    const currentFile = window.location.pathname.split('/').pop() || 'index.html';
+    const rawFile = window.location.pathname.split('/').pop();
+    const currentFile = rawFile || 'index.php';
     document.querySelectorAll('.nav-link[data-page], .mobile-nav-link[data-page]').forEach((link) => {
       const page = link.getAttribute('data-page');
-      if (page === currentFile || (currentFile === '' && page === 'index.html')) {
+      if (
+        page === currentFile ||
+        ((currentFile === 'index.php' || currentFile === 'index.html') && (page === 'index.php' || page === 'index.html'))
+      ) {
         link.classList.add('active');
         link.setAttribute('aria-current', 'page');
       }

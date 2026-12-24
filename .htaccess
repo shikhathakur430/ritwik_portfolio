@@ -1,0 +1,17 @@
+DirectoryIndex index.php index.html
+Options -Indexes
+
+<FilesMatch "\.(sql)$">
+    Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^blog/([a-z0-9-]+)/?$ blog.php?slug=$1 [L,QSA]
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^case-study/([a-z0-9-]+)/?$ case-study.php?slug=$1 [L,QSA]
+</IfModule>
