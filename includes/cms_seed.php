@@ -98,12 +98,12 @@ function ensureInitialCmsData(PDO $pdo): void
             foreach ($cards as $idx => $card) {
                 $featuredImage = trim($card[1]);
                 $imageAlt = html_entity_decode(trim($card[2]), ENT_QUOTES, 'UTF-8');
-                $hrefFile = trim($card[3]);
+                $hrefFile = ltrim(trim($card[3]), '/');
                 $slug = preg_replace('/\.(html|php)$/i', '', $hrefFile);
                 $title = html_entity_decode(trim($card[4]), ENT_QUOTES, 'UTF-8');
                 $shortDesc = html_entity_decode(trim(strip_tags($card[5])), ENT_QUOTES, 'UTF-8');
 
-                $sourcePath = $rootDir . '/' . preg_replace('/\.php$/i', '.html', $hrefFile);
+                $sourcePath = $rootDir . '/' . $slug . '.html';
                 $seoTitle = $title . ' | Ritwik Sachdeva';
                 $metaDesc = $shortDesc;
                 $contentHtml = '<p>' . htmlspecialchars($shortDesc, ENT_QUOTES, 'UTF-8') . '</p>';

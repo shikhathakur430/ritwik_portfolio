@@ -1,0 +1,262 @@
+{
+    "$schema":  "https://openapi.vercel.sh/vercel.json",
+    "cleanUrls":  true,
+    "trailingSlash":  false,
+    "redirects":  [
+                      {
+                          "source":  "/index.php",
+                          "destination":  "/",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/about.php",
+                          "destination":  "/about",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/blogs.php",
+                          "destination":  "/blogs",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/brand-strategy.php",
+                          "destination":  "/brand-strategy",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/case-studies.php",
+                          "destination":  "/case-studies",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/common-ecommerce-management-mistakes-delhi-brands-make.php",
+                          "destination":  "/common-ecommerce-management-mistakes-delhi-brands-make",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/common-performance-marketing-mistakes-that-waste-ad-budget.php",
+                          "destination":  "/common-performance-marketing-mistakes-that-waste-ad-budget",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/common-ppc-campaign-mistakes-that-drain-your-budget.php",
+                          "destination":  "/common-ppc-campaign-mistakes-that-drain-your-budget",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/common-seo-myths-delhi-business-owners-still-believe.php",
+                          "destination":  "/common-seo-myths-delhi-business-owners-still-believe",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/common-smo-mistakes-that-hurt-engagement-and-how-to-fix-them.php",
+                          "destination":  "/common-smo-mistakes-that-hurt-engagement-and-how-to-fix-them",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/common-video-editing-mistakes-that-reduce-engagement.php",
+                          "destination":  "/common-video-editing-mistakes-that-reduce-engagement",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/contact.php",
+                          "destination":  "/contact",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/content-marketing.php",
+                          "destination":  "/content-marketing",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/conversion-funnel-audits.php",
+                          "destination":  "/conversion-funnel-audits",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/digital-marketing-case-study-for-ngo.php",
+                          "destination":  "/digital-marketing-case-study-for-ngo",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/e-commerce-management-services-in-delhi.php",
+                          "destination":  "/e-commerce-management-services-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/ecommerce-management-vs-ecommerce-marketing-whats-the-difference.php",
+                          "destination":  "/ecommerce-management-vs-ecommerce-marketing-whats-the-difference",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/freelance-graphic-designer-in-delhi.php",
+                          "destination":  "/freelance-graphic-designer-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/google-ads-vs-meta-ads-which-works-better-for-delhi-businesses.php",
+                          "destination":  "/google-ads-vs-meta-ads-which-works-better-for-delhi-businesses",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/how-ecommerce-management-services-help-online-stores-grow-in-delhi.php",
+                          "destination":  "/how-ecommerce-management-services-help-online-stores-grow-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/how-performance-marketing-agencies-track-roi-for-delhi-businesses.php",
+                          "destination":  "/how-performance-marketing-agencies-track-roi-for-delhi-businesses",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/how-smo-services-improve-brand-visibility-on-social-media.php",
+                          "destination":  "/how-smo-services-improve-brand-visibility-on-social-media",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/how-to-choose-the-right-branding-consultant-in-delhi.php",
+                          "destination":  "/how-to-choose-the-right-branding-consultant-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/how-to-choose-the-right-ppc-expert-for-your-business-in-delhi.php",
+                          "destination":  "/how-to-choose-the-right-ppc-expert-for-your-business-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/how-to-choose-the-right-seo-expert-in-delhi.php",
+                          "destination":  "/how-to-choose-the-right-seo-expert-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/how-to-choose-the-right-social-media-marketing-agency-in-delhi.php",
+                          "destination":  "/how-to-choose-the-right-social-media-marketing-agency-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/market-audience-research.php",
+                          "destination":  "/market-audience-research",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/meta-ads-case-study-for-education.php",
+                          "destination":  "/meta-ads-case-study-for-education",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/organic-vs-paid-social-media-marketing-whats-the-right-mix.php",
+                          "destination":  "/organic-vs-paid-social-media-marketing-whats-the-right-mix",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/performance-marketing-consultant-in-delhi.php",
+                          "destination":  "/performance-marketing-consultant-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/ppc-expert-in-delhi.php",
+                          "destination":  "/ppc-expert-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/product-photography-and-product-shoot-services-in-delhi.php",
+                          "destination":  "/product-photography-and-product-shoot-services-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/product-photography-mistakes-that-hurt-online-sales.php",
+                          "destination":  "/product-photography-mistakes-that-hurt-online-sales",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/projects.php",
+                          "destination":  "/projects",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/reels-vs-long-form-video-what-works-better-for-brand-growth.php",
+                          "destination":  "/reels-vs-long-form-video-what-works-better-for-brand-growth",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/retainer-advisory.php",
+                          "destination":  "/retainer-advisory",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/seo-expert-in-delhi.php",
+                          "destination":  "/seo-expert-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/services.php",
+                          "destination":  "/services",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/signs-your-brand-identity-needs-a-redesign.php",
+                          "destination":  "/signs-your-brand-identity-needs-a-redesign",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/signs-your-social-media-strategy-needs-professional-help.php",
+                          "destination":  "/signs-your-social-media-strategy-needs-professional-help",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/signs-your-website-needs-an-seo-expert-not-a-diy-approach.php",
+                          "destination":  "/signs-your-website-needs-an-seo-expert-not-a-diy-approach",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/smo-services-in-delhi.php",
+                          "destination":  "/smo-services-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/social-media-strategy.php",
+                          "destination":  "/social-media-strategy",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/video-editing-services-in-delhi.php",
+                          "destination":  "/video-editing-services-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/website-designer-in-delhi.php",
+                          "destination":  "/website-designer-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/what-is-performance-marketing-and-how-it-differs-from-traditional-advertising.php",
+                          "destination":  "/what-is-performance-marketing-and-how-it-differs-from-traditional-advertising",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/what-is-smo-and-how-its-different-from-seo.php",
+                          "destination":  "/what-is-smo-and-how-its-different-from-seo",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/what-to-expect-from-a-professional-product-shoot-in-delhi.php",
+                          "destination":  "/what-to-expect-from-a-professional-product-shoot-in-delhi",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/why-branding-design-matters-more-than-a-logo-for-delhi-businesses.php",
+                          "destination":  "/why-branding-design-matters-more-than-a-logo-for-delhi-businesses",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/why-professional-product-photography-boosts-ecommerce-sales.php",
+                          "destination":  "/why-professional-product-photography-boosts-ecommerce-sales",
+                          "permanent":  true
+                      },
+                      {
+                          "source":  "/why-professional-video-editing-matters-for-brand-content.php",
+                          "destination":  "/why-professional-video-editing-matters-for-brand-content",
+                          "permanent":  true
+                      }
+                  ]
+}

@@ -185,7 +185,7 @@
         demoBtn.rel = 'noopener noreferrer';
         demoBtn.textContent = 'View Full Case Study';
       } else {
-        demoBtn.href = 'contact.html?service=Brand%20Strategy';
+        demoBtn.href = '/contact?service=Brand%20Strategy';
         demoBtn.removeAttribute('target');
         demoBtn.textContent = 'Request Similar Strategy';
       }

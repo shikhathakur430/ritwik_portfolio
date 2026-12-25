@@ -153,19 +153,19 @@
 
     if (q.includes('service') || q.includes('offer') || q.includes('price') || q.includes('cost') || q.includes('strategy') || q.includes('market')) {
       reply =
-        'Ritwik offers <strong>8 dedicated marketing services</strong>: Brand Strategy, Digital Marketing, Campaign Planning, Content Marketing, Social Media Strategy, Conversion &amp; Funnel Audits, Market &amp; Audience Research, and Retainer Advisory. <br><a href="services.html" class="robot-reply-link">Explore all services &rarr;</a>';
+        'Ritwik offers <strong>8 dedicated marketing services</strong>: Brand Strategy, Digital Marketing, Campaign Planning, Content Marketing, Social Media Strategy, Conversion &amp; Funnel Audits, Market &amp; Audience Research, and Retainer Advisory. <br><a href="/services" class="robot-reply-link">Explore all services &rarr;</a>';
     } else if (q.includes('project') || q.includes('case') || q.includes('work') || q.includes('portfolio') || q.includes('campaign')) {
       reply =
-        'You can filter case studies across <strong>Launch Campaigns, Brand Strategy, E-commerce Growth, and Creative Strategy</strong> with interactive briefs. <br><a href="projects.html" class="robot-reply-link">View Case Studies &rarr;</a>';
+        'You can filter case studies across <strong>Launch Campaigns, Brand Strategy, E-commerce Growth, and Creative Strategy</strong> with interactive briefs. <br><a href="/projects" class="robot-reply-link">View Case Studies &rarr;</a>';
     } else if (q.includes('skill') || q.includes('cv') || q.includes('resume') || q.includes('expert') || q.includes('about')) {
       reply =
-        'Core expertise: <strong>Brand Strategy, Content Marketing, Social Media Strategy, Digital Campaigns, Market Research, Audience Positioning, and Analytics Insights</strong>. You can also view Ritwik&rsquo;s workspace and download his CV! <br><a href="about.html" class="robot-reply-link">Visit About Page &rarr;</a>';
+        'Core expertise: <strong>Brand Strategy, Content Marketing, Social Media Strategy, Digital Campaigns, Market Research, Audience Positioning, and Analytics Insights</strong>. You can also view Ritwik&rsquo;s workspace and download his CV! <br><a href="/about" class="robot-reply-link">Visit About Page &rarr;</a>';
     } else if (q.includes('contact') || q.includes('phone') || q.includes('email') || q.includes('instagram') || q.includes('whatsapp') || q.includes('hire')) {
       reply =
-        'Reach Ritwik directly:<br>&bull; Phone: <a href="tel:9289626986" class="robot-reply-link">9289626986</a><br>&bull; Email: <a href="mailto:ritwiksachdeva47@gmail.com" class="robot-reply-link">ritwiksachdeva47@gmail.com</a><br>&bull; Instagram: <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer" class="robot-reply-link">@ritwik_sachdeva_official</a><br><a href="contact.html" class="robot-reply-link">Open Contact Form &rarr;</a>';
+        'Reach Ritwik directly:<br>&bull; Phone: <a href="tel:9289626986" class="robot-reply-link">9289626986</a><br>&bull; Email: <a href="mailto:ritwiksachdeva47@gmail.com" class="robot-reply-link">ritwiksachdeva47@gmail.com</a><br>&bull; Instagram: <a href="https://www.instagram.com/ritwik_sachdeva_official/" target="_blank" rel="noopener noreferrer" class="robot-reply-link">@ritwik_sachdeva_official</a><br><a href="/contact" class="robot-reply-link">Open Contact Form &rarr;</a>';
     } else {
       reply =
-        'Great question! Try asking about <strong>services</strong>, <strong>case studies</strong>, <strong>expertise &amp; CV</strong>, or <strong>contact details</strong> &mdash; or head straight to <a href="contact.html" class="robot-reply-link">Let&rsquo;s Connect &rarr;</a>.';
+        'Great question! Try asking about <strong>services</strong>, <strong>case studies</strong>, <strong>expertise &amp; CV</strong>, or <strong>contact details</strong> &mdash; or head straight to <a href="/contact" class="robot-reply-link">Let&rsquo;s Connect &rarr;</a>.';
     }
 
     window.setTimeout(() => appendMessage('bot', reply), 220);
